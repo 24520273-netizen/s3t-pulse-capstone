@@ -1,11 +1,67 @@
-﻿* {
+/* S3T theme tokens */
+:root {
+  --page: #f1f5f9;
+  --text: #1e293b;
+  --surface: #ffffff;
+  --surface-soft: #f8fafc;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --accent: #2563eb;
+  --accent-strong: #1d4ed8;
+  --error: #b91c1c;
+  --success: #166534;
+  --success-button: #166534;
+  --muted: #64748b;
+  --secondary: #475569;
+  --focus: #1d4ed8;
+  --pending-text: #92400e;
+  --pending-bg: #fef3c7;
+}
+
+.app-theme {
+  min-height: 100vh;
+  background: var(--page);
+  color: var(--text);
+  color-scheme: light;
+}
+
+.app-theme[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0f172a;
+  --text: #f1f5f9;
+  --surface: #172334;
+  --surface-soft: #1e293b;
+  --border: #42546d;
+  --border-strong: #64748b;
+  --accent: #1d4ed8;
+  --accent-strong: #1d4ed8;
+  --error: #fca5a5;
+  --success: #86efac;
+  --muted: #cbd5e1;
+  --secondary: #cbd5e1;
+  --focus: #fbbf24;
+  --pending-text: #fde68a;
+  --pending-bg: #422006;
+}
+
+.app-theme input,
+.app-theme textarea {
+  color: var(--text);
+  background: var(--surface);
+}
+
+.app-theme :focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+* {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  background: #f1f5f9;
-  color: #1e293b;
+  background: var(--page);
+  color: var(--text);
   font-family: Arial, sans-serif;
   line-height: 1.5;
 }
@@ -25,8 +81,8 @@ h1, h2 {
 }
 
 section {
-  background: white;
-  border: 1px solid #e2e8f0;
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: 12px;
   padding: 24px;
   margin-bottom: 20px;
@@ -49,7 +105,7 @@ input, textarea, button {
 }
 
 input, textarea {
-  border: 1px solid #cbd5e1;
+  border: 1px solid var(--border-strong);
 }
 
 textarea {
@@ -58,7 +114,7 @@ textarea {
 }
 
 button {
-  background: #2563eb;
+  background: var(--accent);
   color: white;
   border: none;
   cursor: pointer;
@@ -71,7 +127,7 @@ button:disabled {
 
 article {
   padding: 16px 0;
-  border-bottom: 1px solid #e2e8f0;
+  border-bottom: 1px solid var(--border);
 }
 
 article img {
@@ -83,19 +139,19 @@ article img {
 }
 
 [role="alert"] {
-  color: #b91c1c;
+  color: var(--error);
 }
 
 [role="status"] {
-  color: #166534;
+  color: var(--success);
 }
 
 small {
-  color: #64748b;
+  color: var(--muted);
 }
 
 :focus-visible {
-  outline: 3px solid #60a5fa;
+  outline: 3px solid var(--focus);
   outline-offset: 3px;
 }
 
@@ -106,9 +162,9 @@ small {
 
 .evidence-card {
   padding: 18px;
-  border: 1px solid #cbd5e1;
+  border: 1px solid var(--border-strong);
   border-radius: 12px;
-  background: #ffffff;
+  background: var(--surface);
 }
 
 .evidence-header {
@@ -123,12 +179,12 @@ small {
 
 .evidence-header time {
   font-size: 0.85rem;
-  color: #475569;
+  color: var(--secondary);
 }
 
 .evidence-image {
   width: 100%;
-  background: #f1f5f9;
+  background: var(--page);
   object-fit: contain;
 }
 
@@ -138,15 +194,15 @@ small {
 
 .verify-button {
   min-height: 44px;
-  background: #1d4ed8;
+  background: var(--accent-strong);
 }
 
 .verify-button[aria-pressed="true"] {
-  background: #166534;
+  background: var(--success-button);
 }
 
 :focus-visible {
-  outline: 3px solid #1d4ed8;
+  outline: 3px solid var(--accent-strong);
   outline-offset: 3px;
 }
 
@@ -179,13 +235,13 @@ small {
   width: 100%;
   height: 280px;
   object-fit: contain;
-  background: #f1f5f9;
+  background: var(--page);
   border-radius: 10px;
 }
 
 .story-counter {
   margin: 0;
-  color: #475569;
+  color: var(--secondary);
   font-weight: 600;
 }
 
@@ -202,8 +258,8 @@ small {
 }
 
 .story-controls button:disabled {
-  background: #e2e8f0;
-  color: #475569;
+  background: var(--border);
+  color: var(--secondary);
   opacity: 1;
 }
 
@@ -225,11 +281,11 @@ small {
   display: block;
   width: 100%;
   height: 18px;
-  accent-color: #1d4ed8;
+  accent-color: var(--accent-strong);
 }
 
 .upload-progress span {
-  color: #475569;
+  color: var(--secondary);
   font-size: 0.9rem;
   font-weight: 600;
 }
@@ -237,13 +293,13 @@ small {
 /* Optimistic Post */
 
 .evidence-pending {
-  border: 2px dashed #64748b;
-  background: #f8fafc;
+  border: 2px dashed var(--muted);
+  background: var(--surface-soft);
 }
 
 .pending-label {
-  color: #92400e;
-  background: #fef3c7;
+  color: var(--pending-text);
+  background: var(--pending-bg);
   padding: 8px 12px;
   border-radius: 6px;
   font-weight: 600;
@@ -299,3 +355,4 @@ button {
     min-width: 0;
   }
 }
+

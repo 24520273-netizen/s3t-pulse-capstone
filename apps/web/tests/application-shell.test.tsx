@@ -1,4 +1,5 @@
 // @vitest-environment jsdom
+import { AppProvider } from "../src/context/AppProvider";
 
 import { afterEach, describe, expect, it } from "vitest";
 import { cleanup, render, screen, within } from "@testing-library/react";
@@ -11,7 +12,7 @@ afterEach(cleanup);
 
 function renderShell(path = "/evidence") {
   return render(
-    <MemoryRouter initialEntries={[path]}>
+    <AppProvider><MemoryRouter initialEntries={[path]}>
       <Routes>
         <Route element={<ApplicationShell />}>
           <Route path="/evidence" element={<h1>Evidence Feed</h1>} />
@@ -19,7 +20,7 @@ function renderShell(path = "/evidence") {
           <Route path="/football" element={<h1>Man Dan FC</h1>} />
         </Route>
       </Routes>
-    </MemoryRouter>
+    </MemoryRouter></AppProvider>
   );
 }
 
@@ -83,3 +84,4 @@ describe("C02-C07: Application shell", () => {
     })).toBeVisible();
   });
 });
+

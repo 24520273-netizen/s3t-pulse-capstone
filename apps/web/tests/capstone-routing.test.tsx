@@ -1,4 +1,5 @@
 // @vitest-environment jsdom
+import { AppProvider } from "../src/context/AppProvider";
 
 import { afterEach, describe, expect, it } from "vitest";
 import { cleanup, render, screen, waitFor } from "@testing-library/react";
@@ -15,10 +16,10 @@ function LocationProbe() {
 
 function renderRoute(path: string) {
   render(
-    <MemoryRouter initialEntries={[path]}>
+    <AppProvider><MemoryRouter initialEntries={[path]}>
       <CapstoneRoutes evidence={<h1>Evidence Feed</h1>} />
       <LocationProbe />
-    </MemoryRouter>
+    </MemoryRouter></AppProvider>
   );
 }
 
@@ -56,3 +57,4 @@ describe("Capstone application routing", () => {
       .toBeVisible();
   });
 });
+

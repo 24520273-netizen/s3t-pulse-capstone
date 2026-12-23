@@ -1,3 +1,4 @@
+import { AppProvider } from "./context/AppProvider";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
@@ -30,6 +31,7 @@ if (!root) {
 
 createRoot(root).render(
   <StrictMode>
+    <AppProvider>
     <BrowserRouter>
       <CapstoneRoutes
         evidence={
@@ -41,5 +43,7 @@ createRoot(root).render(
         }
       />
     </BrowserRouter>
+    </AppProvider>
   </StrictMode>
 );
+

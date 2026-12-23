@@ -1,4 +1,5 @@
 import { NavLink, Outlet } from "react-router-dom";
+import { ThemeToggle } from "../components/ThemeToggle";
 import styles from "./ApplicationShell.module.css";
 
 export function ApplicationShell() {
@@ -24,6 +25,8 @@ export function ApplicationShell() {
               Football tracker
             </NavLink>
           </nav>
+
+          <ThemeToggle />
         </div>
       </header>
 
