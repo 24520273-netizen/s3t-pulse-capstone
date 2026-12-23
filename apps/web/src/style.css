@@ -1,0 +1,301 @@
+﻿* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f1f5f9;
+  color: #1e293b;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 760px;
+  margin: 32px auto;
+  padding: 0 20px;
+}
+
+header {
+  margin-bottom: 24px;
+}
+
+h1, h2 {
+  margin-top: 0;
+}
+
+section {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+label {
+  font-weight: 600;
+}
+
+input, textarea, button {
+  font: inherit;
+  padding: 10px 12px;
+  border-radius: 6px;
+}
+
+input, textarea {
+  border: 1px solid #cbd5e1;
+}
+
+textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+article {
+  padding: 16px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+article img {
+  display: block;
+  max-width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+[role="alert"] {
+  color: #b91c1c;
+}
+
+[role="status"] {
+  color: #166534;
+}
+
+small {
+  color: #64748b;
+}
+
+:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: 3px;
+}
+
+.evidence-feed {
+  display: grid;
+  gap: 20px;
+}
+
+.evidence-card {
+  padding: 18px;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.evidence-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 16px;
+  overflow-wrap: anywhere;
+}
+
+.evidence-header time {
+  font-size: 0.85rem;
+  color: #475569;
+}
+
+.evidence-image {
+  width: 100%;
+  background: #f1f5f9;
+  object-fit: contain;
+}
+
+.evidence-caption {
+  overflow-wrap: anywhere;
+}
+
+.verify-button {
+  min-height: 44px;
+  background: #1d4ed8;
+}
+
+.verify-button[aria-pressed="true"] {
+  background: #166534;
+}
+
+:focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  .container {
+    margin: 16px auto;
+    padding: 0 12px;
+  }
+
+  section {
+    padding: 16px;
+  }
+
+  .evidence-card {
+    padding: 12px;
+  }
+}
+
+/* Incident Stories Carousel */
+
+.story-content {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+
+.story-image {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+  background: #f1f5f9;
+  border-radius: 10px;
+}
+
+.story-counter {
+  margin: 0;
+  color: #475569;
+  font-weight: 600;
+}
+
+.story-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.story-controls button {
+  min-height: 44px;
+  min-width: 100px;
+}
+
+.story-controls button:disabled {
+  background: #e2e8f0;
+  color: #475569;
+  opacity: 1;
+}
+
+@media (max-width: 480px) {
+  .story-image {
+    height: 200px;
+  }
+}
+
+/* Upload Progress */
+
+.upload-progress {
+  display: grid;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.upload-progress progress {
+  display: block;
+  width: 100%;
+  height: 18px;
+  accent-color: #1d4ed8;
+}
+
+.upload-progress span {
+  color: #475569;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Optimistic Post */
+
+.evidence-pending {
+  border: 2px dashed #64748b;
+  background: #f8fafc;
+}
+
+.pending-label {
+  color: #92400e;
+  background: #fef3c7;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+/* Responsive layout and accessibility */
+
+.container,
+section,
+form,
+.evidence-card,
+.story-content {
+  min-width: 0;
+}
+
+h1, h2, p {
+  overflow-wrap: anywhere;
+}
+
+input,
+textarea,
+img {
+  max-width: 100%;
+  min-width: 0;
+}
+
+input,
+textarea {
+  width: 100%;
+}
+
+.evidence-feed,
+.story-content {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+button {
+  min-height: 44px;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+  }
+
+  .story-controls button {
+    flex: 1;
+    min-width: 0;
+  }
+}
