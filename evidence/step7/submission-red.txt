@@ -1,0 +1,262 @@
+
+> s3t-pulse-capstone@1.0.0 test
+> vitest run apps/api/tests/appeals.test.ts apps/web/tests/appeals-api.test.ts apps/web/tests/appeal-form.test.tsx
+
+
+ RUN  v5.1.2 C:/Users/Admin/OneDrive/Ta╠Çi li├¬╠úu/HK1-Nam 3/PH├üT TRIß╗éN WEB/Lab6_HW/s3t-pulse-capstone
+
+ Γ¥» apps/web/tests/appeals-api.test.ts (5 tests | 2 failed) 25ms
+   Γ¥» Authenticated appeal client (5)
+     ├ù forwards the bearer token, request identity and signal 18ms
+     Γ£ô does not send a request when obtaining a token fails 1ms
+     Γ£ô rejects a malformed successful response 0ms
+     ├ù rejects unauthorized submission without exposing server diagnostics 3ms
+     Γ£ô does not submit after cancellation 0ms
+ Γ¥» apps/web/tests/appeal-form.test.tsx (3 tests | 3 failed) 27ms
+   Γ¥» Appeal form interface (3)
+     ├ù labels its controls and initially disables submission 21ms
+     ├ù submits validated values and announces a receipt 2ms
+     ├ù shows a safe failure and lets the user retry 2ms
+ Γ¥» apps/api/tests/appeals.test.ts (11 tests | 7 failed) 59ms
+   Γ¥» Authenticated appeal API (8)
+     ├ù requires authentication before processing mutations 32ms
+     ├ù rejects invalid tokens 5ms
+     ├ù stores the verified user, ignoring no client-supplied identity 3ms
+     ├ù rejects unknown identity fields 3ms
+     ├ù validates form content 3ms
+     ├ù rejects a route and payload identifier mismatch 3ms
+     ├ù returns the same receipt on replay and rejects conflicting reuse 3ms
+     Γ£ô returns 404 for an unknown dossier 3ms
+   Γ£ô Appeal MongoDB schema (3)
+     Γ£ô requires an author and request identity 3ms
+     Γ£ô defines a unique per-user request index 0ms
+     Γ£ô enables timestamps and a descending createdAt index 0ms
+System.Management.Automation.RemoteException
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ» Failed Tests 12 ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»
+System.Management.Automation.RemoteException
+ FAIL  apps/api/tests/appeals.test.ts > Authenticated appeal API > requires authentication before processing mutations
+Error: expected 401 "Unauthorized", got 404 "Not Found"
+ Γ¥» apps/api/tests/appeals.test.ts:40:48
+     38|   it("requires authentication before processing mutations", async () =ΓÇª
+     39|     const { app, create } = setup();
+     40|     await request(app).post(path).send(values).expect(401);
+       |                                                ^
+     41|     expect(create).not.toHaveBeenCalled();
+     42|   });
+ Γ¥» Test._assertStatus node_modules/supertest/lib/test.js:535:14
+ Γ¥» node_modules/supertest/lib/test.js:591:13
+ Γ¥» Test._assertFunction node_modules/supertest/lib/test.js:568:13
+ Γ¥» Test.assert node_modules/supertest/lib/test.js:432:23
+ Γ¥» localAssert node_modules/supertest/lib/test.js:382:38
+ Γ¥» Server.<anonymous> node_modules/supertest/lib/test.js:126:7
+System.Management.Automation.RemoteException
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[1/12]ΓÄ»
+System.Management.Automation.RemoteException
+ FAIL  apps/api/tests/appeals.test.ts > Authenticated appeal API > rejects invalid tokens
+Error: expected 401 "Unauthorized", got 404 "Not Found"
+ Γ¥» apps/api/tests/appeals.test.ts:45:84
+     43|   it("rejects invalid tokens", async () => {
+     44|     const { app, create } = setup();
+     45|     await request(app).post(path).auth("invalid", { type: "bearer" }).ΓÇª
+       |                                                                                    ^
+     46|     expect(create).not.toHaveBeenCalled();
+     47|   });
+ Γ¥» Test._assertStatus node_modules/supertest/lib/test.js:535:14
+ Γ¥» node_modules/supertest/lib/test.js:591:13
+ Γ¥» Test._assertFunction node_modules/supertest/lib/test.js:568:13
+ Γ¥» Test.assert node_modules/supertest/lib/test.js:432:23
+ Γ¥» localAssert node_modules/supertest/lib/test.js:382:38
+ Γ¥» Server.<anonymous> node_modules/supertest/lib/test.js:126:7
+System.Management.Automation.RemoteException
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[2/12]ΓÄ»
+System.Management.Automation.RemoteException
+ FAIL  apps/api/tests/appeals.test.ts > Authenticated appeal API > stores the verified user, ignoring no client-supplied identity
+Error: expected 201 "Created", got 404 "Not Found"
+ Γ¥» apps/api/tests/appeals.test.ts:50:104
+     48|   it("stores the verified user, ignoring no client-supplied identity",ΓÇª
+     49|     const { app, create } = setup();
+     50|     const response = await request(app).post(path).auth("test-token", ΓÇª
+       |                                                                                                        ^
+     51|     expect(response.body.appeal.status).toBe("submitted");
+     52|     expect(create).toHaveBeenCalledWith("user-1", values);
+ Γ¥» Test._assertStatus node_modules/supertest/lib/test.js:535:14
+ Γ¥» node_modules/supertest/lib/test.js:591:13
+ Γ¥» Test._assertFunction node_modules/supertest/lib/test.js:568:13
+ Γ¥» Test.assert node_modules/supertest/lib/test.js:432:23
+ Γ¥» localAssert node_modules/supertest/lib/test.js:382:38
+ Γ¥» Server.<anonymous> node_modules/supertest/lib/test.js:126:7
+System.Management.Automation.RemoteException
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[3/12]ΓÄ»
+System.Management.Automation.RemoteException
+ FAIL  apps/api/tests/appeals.test.ts > Authenticated appeal API > rejects unknown identity fields
+Error: expected 400 "Bad Request", got 404 "Not Found"
+ Γ¥» apps/api/tests/appeals.test.ts:57:55
+     55|     const { app, create } = setup();
+     56|     await request(app).post(path).auth("test-token", { type: "bearer" ΓÇª
+     57|       .send({ ...values, authorUid: "another-user" }).expect(400);
+       |                                                       ^
+     58|     expect(create).not.toHaveBeenCalled();
+     59|   });
+ Γ¥» Test._assertStatus node_modules/supertest/lib/test.js:535:14
+ Γ¥» node_modules/supertest/lib/test.js:591:13
+ Γ¥» Test._assertFunction node_modules/supertest/lib/test.js:568:13
+ Γ¥» Test.assert node_modules/supertest/lib/test.js:432:23
+ Γ¥» localAssert node_modules/supertest/lib/test.js:382:38
+ Γ¥» Server.<anonymous> node_modules/supertest/lib/test.js:126:7
+System.Management.Automation.RemoteException
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[4/12]ΓÄ»
+System.Management.Automation.RemoteException
+ FAIL  apps/api/tests/appeals.test.ts > Authenticated appeal API > validates form content
+Error: expected 400 "Bad Request", got 404 "Not Found"
+ Γ¥» apps/api/tests/appeals.test.ts:63:49
+     61|     const { app, create } = setup();
+     62|     await request(app).post(path).auth("test-token", { type: "bearer" ΓÇª
+     63|       .send({ ...values, confirmation: false }).expect(400);
+       |                                                 ^
+     64|     expect(create).not.toHaveBeenCalled();
+     65|   });
+ Γ¥» Test._assertStatus node_modules/supertest/lib/test.js:535:14
+ Γ¥» node_modules/supertest/lib/test.js:591:13
+ Γ¥» Test._assertFunction node_modules/supertest/lib/test.js:568:13
+ Γ¥» Test.assert node_modules/supertest/lib/test.js:432:23
+ Γ¥» localAssert node_modules/supertest/lib/test.js:382:38
+ Γ¥» Server.<anonymous> node_modules/supertest/lib/test.js:126:7
+System.Management.Automation.RemoteException
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[5/12]ΓÄ»
+System.Management.Automation.RemoteException
+ FAIL  apps/api/tests/appeals.test.ts > Authenticated appeal API > rejects a route and payload identifier mismatch
+Error: expected 400 "Bad Request", got 404 "Not Found"
+ Γ¥» apps/api/tests/appeals.test.ts:69:49
+     67|     const { app, create } = setup();
+     68|     await request(app).post(path).auth("test-token", { type: "bearer" ΓÇª
+     69|       .send({ ...values, dossierId: "tanvuu" }).expect(400);
+       |                                                 ^
+     70|     expect(create).not.toHaveBeenCalled();
+     71|   });
+ Γ¥» Test._assertStatus node_modules/supertest/lib/test.js:535:14
+ Γ¥» node_modules/supertest/lib/test.js:591:13
+ Γ¥» Test._assertFunction node_modules/supertest/lib/test.js:568:13
+ Γ¥» Test.assert node_modules/supertest/lib/test.js:432:23
+ Γ¥» localAssert node_modules/supertest/lib/test.js:382:38
+ Γ¥» Server.<anonymous> node_modules/supertest/lib/test.js:126:7
+System.Management.Automation.RemoteException
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[6/12]ΓÄ»
+System.Management.Automation.RemoteException
+ FAIL  apps/api/tests/appeals.test.ts > Authenticated appeal API > returns the same receipt on replay and rejects conflicting reuse
+Error: expected 201 "Created", got 404 "Not Found"
+ Γ¥» apps/api/tests/appeals.test.ts:75:38
+     73|     const { app, rows } = setup();
+     74|     const send = (body: typeof values) => request(app).post(path).authΓÇª
+     75|     const first = await send(values).expect(201);
+       |                                      ^
+     76|     const replay = await send(values).expect(200);
+     77|     expect(replay.body).toEqual(first.body);
+ Γ¥» Test._assertStatus node_modules/supertest/lib/test.js:535:14
+ Γ¥» node_modules/supertest/lib/test.js:591:13
+ Γ¥» Test._assertFunction node_modules/supertest/lib/test.js:568:13
+ Γ¥» Test.assert node_modules/supertest/lib/test.js:432:23
+ Γ¥» localAssert node_modules/supertest/lib/test.js:382:38
+ Γ¥» Server.<anonymous> node_modules/supertest/lib/test.js:126:7
+System.Management.Automation.RemoteException
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[7/12]ΓÄ»
+System.Management.Automation.RemoteException
+ FAIL  apps/web/tests/appeal-form.test.tsx > Appeal form interface > labels its controls and initially disables submission
+TestingLibraryElementError: Unable to find a label with the text of: Appeal reason
+System.Management.Automation.RemoteException
+Ignored nodes: comments, script, style
+<body>
+  <div />
+</body>
+ Γ¥» Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ Γ¥» getAllByLabelText node_modules/@testing-library/dom/dist/queries/label-text.js:111:38
+ Γ¥» node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ Γ¥» node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ Γ¥» apps/web/tests/appeal-form.test.tsx:25:19
+     23|   it("labels its controls and initially disables submission", () => {
+     24|     setup();
+     25|     expect(screen.getByLabelText("Appeal reason")).toBeVisible();
+       |                   ^
+     26|     expect(screen.getByLabelText("Description")).toBeVisible();
+     27|     expect(screen.getByRole("button", { name: "Submit appeal" })).toBeΓÇª
+System.Management.Automation.RemoteException
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[8/12]ΓÄ»
+System.Management.Automation.RemoteException
+ FAIL  apps/web/tests/appeal-form.test.tsx > Appeal form interface > submits validated values and announces a receipt
+TestingLibraryElementError: Unable to find a label with the text of: Appeal reason
+System.Management.Automation.RemoteException
+Ignored nodes: comments, script, style
+<body>
+  <div />
+</body>
+ Γ¥» Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ Γ¥» getAllByLabelText node_modules/@testing-library/dom/dist/queries/label-text.js:111:38
+ Γ¥» node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ Γ¥» node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ Γ¥» fill apps/web/tests/appeal-form.test.tsx:18:35
+     16| }
+     17| async function fill(user: ReturnType<typeof userEvent.setup>) {
+     18|   await user.selectOptions(screen.getByLabelText("Appeal reason"), "prΓÇª
+       |                                   ^
+     19|   await user.type(screen.getByLabelText("Description"), "Academic demoΓÇª
+     20|   await user.click(screen.getByRole("checkbox", { name: /academic demoΓÇª
+ Γ¥» apps/web/tests/appeal-form.test.tsx:30:47
+System.Management.Automation.RemoteException
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[9/12]ΓÄ»
+System.Management.Automation.RemoteException
+ FAIL  apps/web/tests/appeal-form.test.tsx > Appeal form interface > shows a safe failure and lets the user retry
+TestingLibraryElementError: Unable to find a label with the text of: Appeal reason
+System.Management.Automation.RemoteException
+Ignored nodes: comments, script, style
+<body>
+  <div />
+</body>
+ Γ¥» Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ Γ¥» getAllByLabelText node_modules/@testing-library/dom/dist/queries/label-text.js:111:38
+ Γ¥» node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ Γ¥» node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ Γ¥» fill apps/web/tests/appeal-form.test.tsx:18:35
+     16| }
+     17| async function fill(user: ReturnType<typeof userEvent.setup>) {
+     18|   await user.selectOptions(screen.getByLabelText("Appeal reason"), "prΓÇª
+       |                                   ^
+     19|   await user.type(screen.getByLabelText("Description"), "Academic demoΓÇª
+     20|   await user.click(screen.getByRole("checkbox", { name: /academic demoΓÇª
+ Γ¥» apps/web/tests/appeal-form.test.tsx:37:51
+System.Management.Automation.RemoteException
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[10/12]ΓÄ»
+System.Management.Automation.RemoteException
+ FAIL  apps/web/tests/appeals-api.test.ts > Authenticated appeal client > forwards the bearer token, request identity and signal
+Error: Appeal service pending implementation
+ Γ¥» submitDossierAppeal apps/web/src/services/appeals.ts:4:9
+      2| export async function submitDossierAppeal(values: Parameters<AppealSubΓÇª
+      3|   void values; void signal; void getToken;
+      4|   throw new Error("Appeal service pending implementation");
+       |         ^
+      5| }
+      6|
+ Γ¥» apps/web/tests/appeals-api.test.ts:14:18
+System.Management.Automation.RemoteException
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[11/12]ΓÄ»
+System.Management.Automation.RemoteException
+ FAIL  apps/web/tests/appeals-api.test.ts > Authenticated appeal client > rejects unauthorized submission without exposing server diagnostics
+AssertionError: expected [Function] to throw error including 'Appeal request failed' but got 'Appeal service pending implementation'
+System.Management.Automation.RemoteException
+Expected: "Appeal request failed"
+Received: "Appeal service pending implementation"
+System.Management.Automation.RemoteException
+ Γ¥» apps/web/tests/appeals-api.test.ts:30:95
+     28|   it("rejects unauthorized submission without exposing server diagnostΓÇª
+     29|     mockFetch.mockResolvedValue(Response.json({ error: "private diagnoΓÇª
+
+ Test Files  3 failed (3)
+      Tests  12 failed | 7 passed (19)
+   Start at  20:19:51
+   Duration  3.06s (import 73%, environment 20%, transform 4%, tests 3%)
+
+     30|     await expect(submitDossierAppeal(input, new AbortController().signΓÇª
+       |                                                                                               ^
+     31|   });
+     32|   it("does not submit after cancellation", async () => {
+System.Management.Automation.RemoteException
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[12/12]ΓÄ»
+System.Management.Automation.RemoteException

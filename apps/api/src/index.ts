@@ -1,4 +1,5 @@
-﻿import { createApp } from "./app.js";
+import { AppealModel, createMongoAppealStore } from "./appeals.js";
+import { createApp } from "./app.js";
 import { loadConfig } from "./config.js";
 import { createTokenVerifier } from "./auth.js";
 import { createCloudinaryProvider } from "./cloudinary.js";
@@ -24,6 +25,7 @@ async function main() {
 
       posts: createMongoPostStore(),
       tickets: createMongoTicketStore(),
+      appeals: createMongoAppealStore(),
 
       cloudinary: createCloudinaryProvider({
         cloudName: config.CLOUDINARY_CLOUD_NAME,
@@ -35,6 +37,7 @@ async function main() {
     });
 
     await connectDatabase(config.MONGODB_URI);
+    await AppealModel.init();
 
     const server = app.listen(config.PORT, "127.0.0.1", () => {
       console.info(`Media API listening on port ${config.PORT}`);

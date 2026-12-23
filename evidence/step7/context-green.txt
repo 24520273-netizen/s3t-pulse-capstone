@@ -1,0 +1,14 @@
+
+> s3t-pulse-capstone@1.0.0 test
+> vitest run apps/web/tests/appeal-context.test.tsx apps/web/tests/appeal-validation.test.ts
+
+
+ RUN  v5.1.2 C:/Users/Admin/OneDrive/Ta╠Çi li├¬╠úu/HK1-Nam 3/PH├üT TRIß╗éN WEB/Lab6_HW/s3t-pulse-capstone
+
+ Γ£ô apps/web/tests/appeal-validation.test.ts (12 tests) 17ms
+ Γ£ô apps/web/tests/appeal-context.test.tsx (6 tests) 73ms
+
+ Test Files  2 passed (2)
+      Tests  18 passed (18)
+   Start at  20:19:46
+   Duration  2.98s (environment 62%, import 29%, transform 5%, tests 3%, worker 1%)

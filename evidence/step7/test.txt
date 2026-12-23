@@ -1,0 +1,65 @@
+
+> s3t-pulse-capstone@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 C:/Users/Admin/OneDrive/Ta╠Çi li├¬╠úu/HK1-Nam 3/PH├üT TRIß╗éN WEB/Lab6_HW/s3t-pulse-capstone
+
+ Γ£ô apps/web/tests/cloudinary-upload.test.ts (11 tests) 210ms
+ Γ£ô apps/api/tests/cloudinary.test.ts (2 tests) 56ms
+ Γ£ô apps/api/tests/architecture.test.ts (6 tests) 46ms
+ Γ£ô apps/api/tests/dossiers.test.ts (6 tests) 307ms
+stderr | apps/api/tests/realtime.test.ts > Homework 1 - Backend Realtime > preserves successful publication if realtime delivery fails
+Realtime post delivery failed
+System.Management.Automation.RemoteException
+ Γ£ô apps/api/tests/realtime.test.ts (3 tests) 359ms
+ Γ£ô apps/api/tests/cloudinary-api.test.ts (29 tests) 988ms
+ Γ£ô apps/api/tests/cloudinary-provider.test.ts (10 tests) 113ms
+ Γ£ô apps/web/tests/dossiers-api.test.ts (9 tests) 134ms
+ Γ£ô apps/web/tests/upload.test.ts (5 tests) 144ms
+ Γ£ô apps/web/tests/appeals-api.test.ts (5 tests) 134ms
+ Γ£ô apps/web/tests/pusher-sdk.test.ts (2 tests) 15ms
+ Γ£ô apps/web/tests/app-reducer.test.ts (6 tests) 21ms
+ Γ£ô apps/api/tests/appeals.test.ts (11 tests) 371ms
+ Γ£ô apps/api/tests/pusher-sdk.test.ts (3 tests) 22ms
+ Γ£ô apps/api/tests/storage.test.ts (2 tests) 52ms
+ Γ£ô apps/api/tests/db-isolation.test.ts (2 tests) 16ms
+ Γ£ô apps/web/tests/appeal-validation.test.ts (12 tests) 35ms
+ Γ£ô apps/api/tests/post.test.ts (3 tests) 48ms
+ Γ£ô apps/web/tests/appeal-context.test.tsx (6 tests) 160ms
+ Γ£ô apps/web/tests/use-dossier.test.tsx (7 tests) 586ms
+ Γ£ô apps/web/tests/feed.test.tsx (5 tests) 643ms
+ Γ£ô apps/web/tests/stories.test.tsx (3 tests) 601ms
+   Γ£ô Homework 1 - Incident Stories Carousel (3)
+     Γ£ô renders the first incident story 449ms
+ Γ£ô apps/web/tests/theme-toggle.test.tsx (4 tests) 619ms
+ Γ£ô apps/web/tests/realtime.test.tsx (4 tests) 613ms
+   Γ£ô Homework 1 - Frontend Realtime (4)
+     Γ£ô merges incoming posts without refetching or duplicating 476ms
+ Γ£ô apps/web/tests/app-context.test.tsx (5 tests) 486ms
+   Γ£ô Split Context and custom hooks (5)
+     Γ£ô does not rerender a memoized dispatch-only consumer on state updates 366ms
+ Γ£ô apps/web/tests/application-shell.test.tsx (6 tests) 578ms
+   Γ£ô C02-C07: Application shell (6)
+     Γ£ô provides semantic primary navigation 392ms
+ Γ£ô apps/web/tests/upload-progress.test.tsx (1 test) 613ms
+   Γ£ô displays upload progress and removes it after publication 608ms
+ Γ£ô apps/web/tests/capstone-routing.test.tsx (6 tests) 339ms
+ Γ£ô apps/web/tests/dossier-page.test.tsx (5 tests) 503ms
+ Γ£ô apps/web/tests/appeal-lifecycle.test.tsx (2 tests) 52ms
+ Γ£ô apps/web/tests/optimistic.test.tsx (7 tests) 1471ms
+   Γ£ô Homework 1 - Optimistic UI (3)
+     Γ£ô shows a pending post before server confirmation 605ms
+ Γ£ô apps/web/tests/appeal-form.test.tsx (3 tests) 2221ms
+   Γ£ô Appeal form interface (3)
+     Γ£ô labels its controls and initially disables submission 311ms
+     Γ£ô submits validated values and announces a receipt 944ms
+     Γ£ô shows a safe failure and lets the user retry 964ms
+
+ Test Files  32 passed (32)
+      Tests  191 passed (191)
+   Start at  20:20:19
+   Duration  10.80s (environment 60%, import 28%, tests 10%, worker 1%, transform 1%)
+
+    Isolate  32 workers spawned ┬╖ ~3.24s startup each (spawn + environment, per file)
+             at least ~2.22s faster with isolate: false ΓÇö reuses workers across files instead of one per file

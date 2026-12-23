@@ -17,6 +17,10 @@ export function ApplicationShell() {
               Evidence feed
             </NavLink>
 
+            <NavLink to="/dossier/himass" className={styles.link}>
+              Dossiers
+            </NavLink>
+
             <NavLink to="/reels" className={styles.link}>
               Reels
             </NavLink>

@@ -356,3 +356,76 @@ button {
   }
 }
 
+
+/* Dossier layout */
+.app-theme main a {
+  color: var(--text);
+}
+
+.dossier-notice {
+  padding: 16px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.dossier-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.dossier-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 12px;
+}
+
+.dossier-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+  margin: 0;
+}
+
+.dossier-details div {
+  min-width: 0;
+}
+
+.dossier-details dt {
+  font-weight: 700;
+}
+
+.dossier-details dd {
+  margin: 4px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.dossier-evidence-list {
+  padding-inline-start: 24px;
+  overflow-wrap: anywhere;
+}
+
+
+/* Step 7 appeal form */
+.appeal-fields {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  margin: 0;
+  padding: 16px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+}
+.appeal-fields select {
+  width: 100%; min-width: 0; max-width: 100%; min-height: 44px;
+  font: inherit; padding: 10px 12px; border-radius: 6px;
+  color: var(--text); background: var(--surface); border: 1px solid var(--border-strong);
+}
+.appeal-fields p { margin: 0; color: var(--error); }
+.appeal-confirmation {
+  display: flex; align-items: center; gap: 12px; min-height: 44px;
+}
+.appeal-confirmation input { width: auto; min-width: 20px; min-height: 20px; flex-shrink: 0; }

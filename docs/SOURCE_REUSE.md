@@ -29,3 +29,8 @@ The listed modules are candidates, not yet migrated or verified.
 - Review dependency compatibility and security advisories.
 - Do not copy demo authentication bypasses into production.
 - Use a dedicated database and authorized demonstration assets.
+
+
+## Step 7 migration
+
+Lab4-HW3 dossier fields, loading/retry/abort lifecycle, form validation, submission locking and payload replay checks were adapted to strict TypeScript. The capstone uses authenticated mutations, clientRequestId, and a MongoDB store instead of the original in-memory appeal list. Live persistence remains unverified.

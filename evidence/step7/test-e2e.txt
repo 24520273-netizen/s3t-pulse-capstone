@@ -1,0 +1,11 @@
+
+> s3t-pulse-capstone@1.0.0 test:e2e
+> playwright test
+
+
+Running 2 tests using 2 workers
+
+  Γ£ô  1 [chromium] ΓÇ║ tests\e2e\exercise1.spec.ts:3:1 ΓÇ║ Cloudinary signed direct upload and post creation (1.6s)
+  Γ£ô  2 [chromium] ΓÇ║ tests\e2e\dossier.spec.ts:2:1 ΓÇ║ dossier route submits an authenticated demonstration appeal (mocked HTTP) (1.7s)
+
+  2 passed (5.8s)

@@ -1,0 +1,19 @@
+
+> s3t-pulse-capstone@1.0.0 test
+> vitest run apps/api/tests/appeals.test.ts apps/web/tests/appeals-api.test.ts apps/web/tests/appeal-form.test.tsx apps/web/tests/appeal-context.test.tsx
+
+
+ RUN  v5.1.2 C:/Users/Admin/OneDrive/Ta╠Çi li├¬╠úu/HK1-Nam 3/PH├üT TRIß╗éN WEB/Lab6_HW/s3t-pulse-capstone
+
+ Γ£ô apps/web/tests/appeals-api.test.ts (5 tests) 38ms
+ Γ£ô apps/api/tests/appeals.test.ts (11 tests) 77ms
+ Γ£ô apps/web/tests/appeal-context.test.tsx (6 tests) 75ms
+ Γ£ô apps/web/tests/appeal-form.test.tsx (3 tests) 2026ms
+   Γ£ô Appeal form interface (3)
+     Γ£ô submits validated values and announces a receipt 922ms
+     Γ£ô shows a safe failure and lets the user retry 923ms
+
+ Test Files  4 passed (4)
+      Tests  25 passed (25)
+   Start at  20:19:55
+   Duration  3.91s (tests 35%, environment 31%, import 31%, transform 2%)

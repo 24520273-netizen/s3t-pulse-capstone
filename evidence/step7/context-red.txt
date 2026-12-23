@@ -1,0 +1,48 @@
+
+> s3t-pulse-capstone@1.0.0 test
+> vitest run apps/web/tests/appeal-context.test.tsx
+
+
+ RUN  v5.1.2 C:/Users/Admin/OneDrive/Ta╠Çi li├¬╠úu/HK1-Nam 3/PH├üT TRIß╗éN WEB/Lab6_HW/s3t-pulse-capstone
+
+ Γ¥» apps/web/tests/appeal-context.test.tsx (6 tests | 5 failed) 54ms
+   Γ¥» Appeal FormContext (6)
+     ├ù starts with empty fields bound to the dossier 33ms
+     ├ù derives validity from updated field values 4ms
+     ├ù resets the form while preserving its dossier 4ms
+     ├ù does not submit an invalid form 3ms
+     ├ù blocks simultaneous duplicate submissions 3ms
+     Γ£ô rejects access outside its provider 4ms
+System.Management.Automation.RemoteException
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ» Failed Tests 5 ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»
+System.Management.Automation.RemoteException
+ FAIL  apps/web/tests/appeal-context.test.tsx > Appeal FormContext > starts with empty fields bound to the dossier
+ FAIL  apps/web/tests/appeal-context.test.tsx > Appeal FormContext > derives validity from updated field values
+ FAIL  apps/web/tests/appeal-context.test.tsx > Appeal FormContext > resets the form while preserving its dossier
+ FAIL  apps/web/tests/appeal-context.test.tsx > Appeal FormContext > does not submit an invalid form
+ FAIL  apps/web/tests/appeal-context.test.tsx > Appeal FormContext > blocks simultaneous duplicate submissions
+Error: useAppealForm must be used within AppealFormProvider
+ Γ¥» useAppealForm apps/web/src/context/AppealFormContext.ts:44:11
+     42|
+     43|   if (context === null) {
+     44|     throw new Error(
+       |           ^
+     45|       "useAppealForm must be used within AppealFormProvider"
+     46|     );
+ Γ¥» wrapper apps/web/tests/appeal-context.test.tsx:33:25
+ Γ¥» TestComponent node_modules/@testing-library/react/dist/pure.js:339:27
+ Γ¥» Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:28571:20
+ Γ¥» renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:8030:22
+ Γ¥» updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10569:19
+ Γ¥» beginWork node_modules/react-dom/cjs/react-dom-client.development.js:12205:18
+ Γ¥» runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:1048:13
+ Γ¥» performUnitOfWork node_modules/react-dom/cjs/react-dom-client.development.js:19176:22
+ Γ¥» workLoopSync node_modules/react-dom/cjs/react-dom-client.development.js:19004:41
+System.Management.Automation.RemoteException
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[1/1]ΓÄ»
+System.Management.Automation.RemoteException
+
+ Test Files  1 failed (1)
+      Tests  5 failed | 1 passed (6)
+   Start at  20:19:41
+   Duration  3.32s (environment 74%, import 23%, tests 2%, transform 1%)

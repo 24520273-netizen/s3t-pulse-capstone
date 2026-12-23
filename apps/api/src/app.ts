@@ -1,4 +1,7 @@
-﻿import express from "express";
+import express from "express";
+import { createAppealRouter } from "./routes/appeals.js";
+import type { AppealStore } from "./appeals.js";
+import { createDossierRouter } from "./routes/dossiers.js";
 import type {
   Request,
   ErrorRequestHandler
@@ -23,6 +26,7 @@ import type { PostRecord } from "./media.js";
 
 type RuntimeDependencies = AppDependencies & {
   cloudinary: CloudinaryPort;
+  appeals?: AppealStore;
   publishPostCreated?: (post: PostRecord) => Promise<void>;
 };
 
@@ -114,6 +118,10 @@ export function createApp(deps: RuntimeDependencies) {
   app.get("/api/health", (_req, res) => {
     res.json({ status: "ok" });
   });
+
+  app.use("/api/v2/dossiers", createDossierRouter());
+
+  app.use("/api/v2", createAppealRouter(req => authenticate(req, deps), deps.appeals));
 
   // Request a signed upload URL.
   app.post("/api/v2/media/sign", async (req, res) => {
@@ -274,4 +282,3 @@ export function createApp(deps: RuntimeDependencies) {
 
   return app;
 }
-
