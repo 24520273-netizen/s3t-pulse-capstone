@@ -29,7 +29,8 @@
                     "apps/web/vite.config.ts",
                     "vitest.config.ts",
                     "playwright.config.ts",
-                    "vitest.mongo.config.ts"
+                    "vitest.mongo.config.ts",
+                    "packages/football/tests"
                 ],
     "exclude":  [
                     "**/node_modules",

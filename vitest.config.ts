@@ -6,6 +6,7 @@ export default defineConfig({
   test: {
     environment: "node",
     include: [
+      "packages/football/tests/**/*.test.ts",
       "apps/api/tests/**/*.test.ts",
       "apps/web/tests/**/*.test.{ts,tsx}"
     ],
@@ -14,4 +15,3 @@ export default defineConfig({
     testTimeout: 10000
   }
 });
-

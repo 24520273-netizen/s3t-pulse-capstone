@@ -12,15 +12,16 @@
                     "node":  "\u003e=24 \u003c25"
                 },
     "scripts":  {
-                    "dev:web":  "npm run dev --workspace @s3t-pulse/web",
-                    "dev:api":  "npm run dev --workspace @s3t-pulse/api",
-                    "typecheck":  "tsc --noEmit",
                     "lint":  "eslint .",
-                    "test":  "vitest run",
-                    "test:watch":  "vitest",
-                    "test:e2e":  "playwright test",
                     "build":  "npm run typecheck \u0026\u0026 npm run build --workspace @s3t-pulse/api \u0026\u0026 npm run build --workspace @s3t-pulse/web",
-                    "test:concurrency":  "vitest run --config vitest.mongo.config.ts"
+                    "build:football":  "npm run build --workspace @s3t-pulse/football",
+                    "typecheck":  "npm run build:football \u0026\u0026 tsc --noEmit",
+                    "test":  "npm run build:football \u0026\u0026 vitest run",
+                    "test:watch":  "npm run build:football \u0026\u0026 vitest",
+                    "test:e2e":  "npm run build:football \u0026\u0026 playwright test",
+                    "test:concurrency":  "npm run build:football \u0026\u0026 vitest run --config vitest.mongo.config.ts",
+                    "dev:web":  "npm run build:football \u0026\u0026 npm run dev --workspace @s3t-pulse/web",
+                    "dev:api":  "npm run build:football \u0026\u0026 npm run dev --workspace @s3t-pulse/api"
                 },
     "devDependencies":  {
                             "@eslint/js":  "9.39.5",

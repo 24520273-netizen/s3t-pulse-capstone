@@ -50,3 +50,13 @@ Lab5-HW1 endorsement transaction, signature uniqueness, atomic increment,
 duplicate response handling and concurrency-test patterns were adapted.
 Firebase UID replaces the old demo-cookie and IP-based identity.
 Production writes require a transaction-capable MongoDB deployment.
+
+
+## Step 10 migration
+
+Homework3 domain, state, fixtures and domain/reducer tests were moved
+into @s3t-pulse/football for shared frontend/API use.
+Metrics, match-history and fan-reaction components were adapted to
+the capstone theme. The subscription channel was changed to
+s3t-pulse-football to separate capstone events from Homework3.
+Sentry remains scheduled for Step 14.

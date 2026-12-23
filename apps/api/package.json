@@ -17,6 +17,7 @@
                          "firebase-admin":  "14.7.0",
                          "mongoose":  "8.24.15",
                          "pusher":  "5.3.4",
-                         "zod":  "4.6.7"
+                         "zod":  "4.6.7",
+                         "@s3t-pulse/football":  "1.0.0"
                      }
 }
