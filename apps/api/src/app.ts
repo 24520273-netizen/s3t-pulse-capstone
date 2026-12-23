@@ -1,4 +1,6 @@
 import express from "express";
+import { createEndorsementRouter } from "./routes/endorsements.js";
+import type { EndorsementStore } from "./endorsements.js";
 import { createReelsRouter } from "./routes/reels.js";
 import type { ReelStore } from "./reels.js";
 import { createAppealRouter } from "./routes/appeals.js";
@@ -28,6 +30,7 @@ import type { PostRecord } from "./media.js";
 
 type RuntimeDependencies = AppDependencies & {
   cloudinary: CloudinaryPort;
+  endorsements?: EndorsementStore;
   reels?: ReelStore;
   appeals?: AppealStore;
   publishPostCreated?: (post: PostRecord) => Promise<void>;
@@ -127,6 +130,8 @@ export function createApp(deps: RuntimeDependencies) {
   app.use("/api/v2", createAppealRouter(req => authenticate(req, deps), deps.appeals));
 
   app.use("/api/v2/reels", createReelsRouter(deps.reels));
+
+  app.use("/api/v2", createEndorsementRouter(req => authenticate(req, deps), deps.endorsements));
 
   // Request a signed upload URL.
   app.post("/api/v2/media/sign", async (req, res) => {

@@ -1,3 +1,4 @@
+import { SignatureModel, createMongoEndorsementStore } from "./endorsements.js";
 import { ReelModel, createMongoReelStore } from "./reels.js";
 import { AppealModel, createMongoAppealStore } from "./appeals.js";
 import { createApp } from "./app.js";
@@ -26,6 +27,7 @@ async function main() {
 
       posts: createMongoPostStore(),
       tickets: createMongoTicketStore(),
+      endorsements: createMongoEndorsementStore(),
       reels: createMongoReelStore(),
       appeals: createMongoAppealStore(),
 
@@ -39,6 +41,7 @@ async function main() {
     });
 
     await connectDatabase(config.MONGODB_URI);
+    await SignatureModel.init();
     await ReelModel.init();
     await AppealModel.init();
 

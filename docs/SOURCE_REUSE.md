@@ -42,3 +42,11 @@ Lab5-HW1 filter intersection, synthetic telemetry calculations,
 video playback request tracking, visibility cleanup, fixture metadata
 and Reel model patterns were adapted to strict TypeScript.
 The existing demoIdentity middleware was not migrated.
+
+
+## Step 9 migration
+
+Lab5-HW1 endorsement transaction, signature uniqueness, atomic increment,
+duplicate response handling and concurrency-test patterns were adapted.
+Firebase UID replaces the old demo-cookie and IP-based identity.
+Production writes require a transaction-capable MongoDB deployment.

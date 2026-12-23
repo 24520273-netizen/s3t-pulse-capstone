@@ -1,3 +1,4 @@
+import { ClientAuthProvider } from "./context/ClientAuthContext";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
@@ -23,11 +24,13 @@ if (!root) throw new Error("Root element not found");
 createRoot(root).render(
   <StrictMode>
     <AppProvider>
-      <BrowserRouter>
+      <ClientAuthProvider auth={auth}>
+<BrowserRouter>
         <CapstoneRoutes submitAppeal={submitAppeal} evidence={
           <App auth={auth} mockMode={mockMode} {...(subscribeToPosts ? { subscribeToPosts } : {})} />
         } />
       </BrowserRouter>
+</ClientAuthProvider>
     </AppProvider>
   </StrictMode>
 );

@@ -1,3 +1,4 @@
+import { EndorseButton } from "./EndorseButton";
 import { useState } from "react";
 import type { Reel } from "../domain/reel";
 import { useReelPlayback } from "../hooks/useReelPlayback";
@@ -56,7 +57,7 @@ export function ReelCard({ reel }: { reel: Reel }) {
           </a>
         </p>
 
-        <p>Endorsements: {reel.endorsements}</p>
+        <EndorseButton reel={reel} />
       </div>
     </article>
   );
