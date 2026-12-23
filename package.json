@@ -1,0 +1,14 @@
+{
+  "name": "s3t-pulse-capstone",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "S3T Pulse - Verified Civic and Media Hub",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=24 <25"
+  }
+}

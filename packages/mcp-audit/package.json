@@ -1,0 +1,6 @@
+{
+    "name":  "@s3t-pulse/mcp-audit",
+    "version":  "1.0.0",
+    "private":  true,
+    "type":  "module"
+}
