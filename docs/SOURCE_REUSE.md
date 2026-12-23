@@ -34,3 +34,11 @@ The listed modules are candidates, not yet migrated or verified.
 ## Step 7 migration
 
 Lab4-HW3 dossier fields, loading/retry/abort lifecycle, form validation, submission locking and payload replay checks were adapted to strict TypeScript. The capstone uses authenticated mutations, clientRequestId, and a MongoDB store instead of the original in-memory appeal list. Live persistence remains unverified.
+
+
+## Step 8 migration
+
+Lab5-HW1 filter intersection, synthetic telemetry calculations,
+video playback request tracking, visibility cleanup, fixture metadata
+and Reel model patterns were adapted to strict TypeScript.
+The existing demoIdentity middleware was not migrated.

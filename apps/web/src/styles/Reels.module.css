@@ -1,0 +1,138 @@
+.page {
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 0 20px;
+  min-width: 0;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) auto;
+  align-items: end;
+  gap: 16px;
+}
+
+.filters > div {
+  min-width: 0;
+}
+
+.filters label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.filters select {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 10px;
+  font: inherit;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+}
+
+.feed {
+  display: grid;
+  gap: 24px;
+  max-height: 85dvh;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  scroll-snap-type: y proximity;
+  padding: 4px;
+}
+
+.card {
+  min-width: 0;
+  padding: 0;
+  overflow: hidden;
+  scroll-snap-align: start;
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.media {
+  position: relative;
+  background: #000000;
+}
+
+.media video {
+  display: block;
+  width: 100%;
+  height: clamp(260px, 50vh, 460px);
+  object-fit: contain;
+}
+
+.hud {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: min(290px, calc(100% - 24px));
+  padding: 12px;
+  border: 1px solid #94a3b8;
+  border-radius: 8px;
+  background: #101827;
+  color: #f8fafc;
+  font-variant-numeric: tabular-nums;
+}
+
+.hud p {
+  margin: 8px 0;
+}
+
+.hud small {
+  color: #e2e8f0;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.metrics div {
+  min-width: 0;
+}
+
+.metrics dt {
+  font-size: 0.8rem;
+}
+
+.metrics dd {
+  margin: 4px 0 0;
+  font-weight: 700;
+}
+
+.details {
+  padding: 16px;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 0 12px;
+  }
+
+  .filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hud {
+    position: static;
+    width: 100%;
+    border-radius: 0;
+  }
+
+  .media video {
+    height: 260px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feed {
+    scroll-snap-type: none;
+    scroll-behavior: auto;
+  }
+}

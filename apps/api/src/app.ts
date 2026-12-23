@@ -1,4 +1,6 @@
 import express from "express";
+import { createReelsRouter } from "./routes/reels.js";
+import type { ReelStore } from "./reels.js";
 import { createAppealRouter } from "./routes/appeals.js";
 import type { AppealStore } from "./appeals.js";
 import { createDossierRouter } from "./routes/dossiers.js";
@@ -26,6 +28,7 @@ import type { PostRecord } from "./media.js";
 
 type RuntimeDependencies = AppDependencies & {
   cloudinary: CloudinaryPort;
+  reels?: ReelStore;
   appeals?: AppealStore;
   publishPostCreated?: (post: PostRecord) => Promise<void>;
 };
@@ -122,6 +125,8 @@ export function createApp(deps: RuntimeDependencies) {
   app.use("/api/v2/dossiers", createDossierRouter());
 
   app.use("/api/v2", createAppealRouter(req => authenticate(req, deps), deps.appeals));
+
+  app.use("/api/v2/reels", createReelsRouter(deps.reels));
 
   // Request a signed upload URL.
   app.post("/api/v2/media/sign", async (req, res) => {

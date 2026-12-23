@@ -1,3 +1,4 @@
+import { ReelsPage } from "./pages/ReelsPage";
 import type { ReactNode } from "react";
 import { Link, Navigate, Route, Routes } from "react-router-dom";
 import type { AppealSubmitter } from "./context/AppealFormContext";
@@ -16,7 +17,7 @@ export function CapstoneRoutes({ evidence, submitAppeal }: { evidence: ReactNode
         <Route index element={<Navigate to="/evidence" replace />} />
         <Route path="evidence" element={evidence} />
         <Route path="dossier/:id" element={<DossierPage onSubmitAppeal={submitAppeal} />} />
-        <Route path="reels" element={<PendingPage title="Video Reels" />} />
+        <Route path="reels" element={<ReelsPage />} />
         <Route path="football" element={<PendingPage title="Man Dan FC" />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>

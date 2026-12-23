@@ -6,7 +6,8 @@
     "scripts":  {
                     "build":  "tsc -p tsconfig.build.json",
                     "dev":  "tsx watch src/index.ts",
-                    "start":  "node dist/index.js"
+                    "start":  "node dist/index.js",
+                    "seed:reels":  "tsx src/seed-reels.ts"
                 },
     "dependencies":  {
                          "cloudinary":  "2.11.0",

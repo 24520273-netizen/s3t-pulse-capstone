@@ -1,3 +1,4 @@
+import { ReelModel, createMongoReelStore } from "./reels.js";
 import { AppealModel, createMongoAppealStore } from "./appeals.js";
 import { createApp } from "./app.js";
 import { loadConfig } from "./config.js";
@@ -25,6 +26,7 @@ async function main() {
 
       posts: createMongoPostStore(),
       tickets: createMongoTicketStore(),
+      reels: createMongoReelStore(),
       appeals: createMongoAppealStore(),
 
       cloudinary: createCloudinaryProvider({
@@ -37,6 +39,7 @@ async function main() {
     });
 
     await connectDatabase(config.MONGODB_URI);
+    await ReelModel.init();
     await AppealModel.init();
 
     const server = app.listen(config.PORT, "127.0.0.1", () => {
