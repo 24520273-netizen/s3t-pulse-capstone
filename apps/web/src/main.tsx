@@ -1,6 +1,8 @@
-﻿import { StrictMode } from "react";
+import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
+import { BrowserRouter } from "react-router-dom";
 import { App } from "./App";
+import { CapstoneRoutes } from "./CapstoneRoutes";
 import { createPostSubscriber } from "./realtime";
 import { createFirebaseAuth, createMockAuth } from "./auth";
 import "./style.css";
@@ -28,10 +30,16 @@ if (!root) {
 
 createRoot(root).render(
   <StrictMode>
-    <App
-      auth={auth}
-      mockMode={mockMode}
-      {...(subscribeToPosts ? { subscribeToPosts } : {})}
-    />
+    <BrowserRouter>
+      <CapstoneRoutes
+        evidence={
+          <App
+            auth={auth}
+            mockMode={mockMode}
+            {...(subscribeToPosts ? { subscribeToPosts } : {})}
+          />
+        }
+      />
+    </BrowserRouter>
   </StrictMode>
 );
