@@ -29,4 +29,13 @@ All demonstration data must be clearly identified as simulated.
 
 ## Status
 
-Foundation phase. Features and verification are pending implementation.
+Steps 1-11 are implemented; see [Step 11 live verification](docs/STEP11_VERIFICATION.md).
+Step 12 Browser WebMCP adds three validated tools to the shared shell, with
+unsupported-browser fallback and browser modal confirmation before local draft
+staging. It never submits an appeal; use the existing authenticated dossier form.
+See [Step 12 contract](docs/STEP12_CONTRACT.md) and `/llms.txt` for discovery.
+
+Run `npm.cmd run verify:quality -- 12` for the recorded regression gates.
+The user-confirmed continuation is documented in [Steps 12-14](docs/STEP12_14_PLAN.md).
+Step 13 includes MCP, ToolLoopAgent and self-healing QA; Step 14 is Sentry,
+Lighthouse and Accessibility. No deployment or Step 15-17 work is included.

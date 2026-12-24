@@ -1,0 +1,108 @@
+{
+  "recordedAt": "2026-12-24T05:49:58.472Z",
+  "verification": "Actual browser capability detection; no injected runtime, no mocked native API",
+  "results": [
+    {
+      "flags": [],
+      "browserVersion": "160.0.8195.19",
+      "capability": {
+        "secureContext": true,
+        "toolManager": "undefined",
+        "documentModelContext": "undefined",
+        "legacyNavigatorModelContext": "undefined",
+        "documentMethods": [],
+        "documentTestingMethods": [],
+        "navigatorTestingMethods": [],
+        "toolSource": "undefined"
+      },
+      "discovery": {
+        "available": false
+      },
+      "status": "Browser WebMCP: unavailable. Use the manual application controls.",
+      "pageErrors": []
+    },
+    {
+      "flags": [
+        "--enable-experimental-web-platform-features",
+        "--enable-features=WebMCP"
+      ],
+      "browserVersion": "160.0.8195.19",
+      "capability": {
+        "secureContext": true,
+        "toolManager": "undefined",
+        "documentModelContext": "function",
+        "legacyNavigatorModelContext": "undefined",
+        "documentMethods": [
+          "ontoolchange",
+          "ontoolactivated",
+          "ontoolcancel",
+          "executeTool",
+          "getTools",
+          "registerTool",
+          "waitForToolsUntil",
+          "resumeTool",
+          "constructor"
+        ],
+        "documentTestingMethods": [],
+        "navigatorTestingMethods": [],
+        "toolSource": "undefined"
+      },
+      "discovery": {
+        "available": true,
+        "tools": [
+          {
+            "name": "compareBanTimeline",
+            "keys": [],
+            "methods": [
+              "name",
+              "description",
+              "title",
+              "source",
+              "origin",
+              "inputSchema",
+              "outputSchema",
+              "annotations",
+              "constructor"
+            ]
+          },
+          {
+            "name": "draftCommunityAppeal",
+            "keys": [],
+            "methods": [
+              "name",
+              "description",
+              "title",
+              "source",
+              "origin",
+              "inputSchema",
+              "outputSchema",
+              "annotations",
+              "constructor"
+            ]
+          },
+          {
+            "name": "queryEvidenceTelemetry",
+            "keys": [],
+            "methods": [
+              "name",
+              "description",
+              "title",
+              "source",
+              "origin",
+              "inputSchema",
+              "outputSchema",
+              "annotations",
+              "constructor"
+            ]
+          }
+        ],
+        "readExecution": {
+          "result": "{\"ok\":true,\"data\":{\"dossier\":{\"id\":\"himass\",\"playerName\":\"Himass\",\"caseId\":\"DEMO-001\",\"category\":\"Sample review A\",\"reviewStage\":\"Initial assessment\",\"status\":\"Under review\",\"summary\":\"Fictional case record for demonstrating the tribunal workflow.\",\"evidence\":[\"Sample review document A\",\"Sample match record A\",\"Sample appeal statement A\"]},\"timestampComparisonAvailable\":false,\"disclaimer\":\"Fictional teaching dossier. No ban or handcam timeline was verified.\"}}"
+        },
+        "telemetryExecution": "{\"ok\":true,\"data\":{\"reel\":{\"_id\":\"650000000000000000000004\",\"title\":\"TanVuu / Group - demo archive\",\"videoUrl\":\"https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4\",\"player\":\"TanVuu\",\"tournamentStage\":\"Group\",\"zone\":\"NA\",\"fps\":52,\"verticalRecoilDeg\":15.1,\"syncOffsetMs\":12,\"sourceType\":\"synthetic\",\"sourceUrl\":\"https://interactive-examples.mdn.mozilla.net/pages/tabbed/video.html\",\"sourceNote\":\"Flower sample video for UI testing only. Not esports or handcam footage. All telemetry values are synthetic.\",\"endorsements\":0},\"fpsStability\":\"DESYNC\",\"disclaimer\":\"Synthetic teaching telemetry; not verified gameplay evidence.\"}}"
+      },
+      "status": "Browser WebMCP: registered.",
+      "pageErrors": []
+    }
+  ]
+}

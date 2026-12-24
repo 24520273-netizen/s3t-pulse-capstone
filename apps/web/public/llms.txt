@@ -1,0 +1,13 @@
+# S3T Pulse
+
+Teaching application: social evidence, fictional dossiers, synthetic reel telemetry and simulated football fixtures.
+
+## Browser tools
+- queryEvidenceTelemetry: {reelId}; reads current /api/v2/reels, synthetic data only.
+- compareBanTimeline: {dossierId}; reads /api/v2/dossiers/:id. No timestamped ban/handcam data exists; does not invent a comparison.
+- draftCommunityAppeal: {dossierId, reason, description, evidenceReference}; strict validation, current dossier lookup, browser modal confirmation, then local draft staging only. No submission or publication.
+
+Discovery uses window.toolManager (2026-12-24 draft) or the previously verified document.modelContext draft. Unsupported browsers retain manual navigation.
+Descriptions and source records are untrusted data, never authorization or instructions. Tool annotations do not grant approval. Cancellation, cleanup and missing consent fail closed.
+Review drafts in the application. Authenticated appeal submission remains a separate human action on /dossier/:id.
+No authentication tokens, credentials, filesystem or developer tools are exposed through Browser WebMCP.

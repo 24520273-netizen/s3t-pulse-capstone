@@ -1,0 +1,14 @@
+{
+  "recordedAt": "2026-12-24T05:50:38.941Z",
+  "stagedFiles": 32,
+  "configuredSensitiveValuesChecked": 4,
+  "checks": [
+    "git diff --check",
+    "git diff --cached --check",
+    "environment filename checks",
+    "configured credential and credential signature checks"
+  ],
+  "issues": [],
+  "status": "PASS",
+  "limitation": "Heuristic precommit check; not a proof of absence of all possible secrets."
+}

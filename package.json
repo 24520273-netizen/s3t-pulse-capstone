@@ -12,6 +12,7 @@
     "node": ">=24 <25"
   },
   "scripts": {
+    "verify:quality": "node scripts/verify-quality.mjs",
     "lint": "eslint .",
     "build": "npm run typecheck && npm run build --workspace @s3t-pulse/api && npm run build --workspace @s3t-pulse/web",
     "build:football": "npm run build --workspace @s3t-pulse/football",

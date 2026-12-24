@@ -2,6 +2,15 @@
 
 All contracts are initially pending verification.
 
+## Verification updates
+
+- Step 12: C30-C32 implemented and verified; native document.modelContext
+  discovery/read-only execution and unsupported-browser fallback are separately
+  recorded from injected runtime/consent tests. See docs/STEP12_VERIFICATION.md.
+- The user's clarified plan assigns Developer MCP, ToolLoopAgent and self-healing
+  QA to Step 13, and Sentry/Lighthouse/Accessibility to Step 14. See
+  docs/STEP12_14_PLAN.md. Step 15-17 work remains outside this continuation.
+
 ## A. Architecture
 - C01: One monorepo with web, API and MCP workspaces.
 - C02: Both tracks share navigation and a unified API.

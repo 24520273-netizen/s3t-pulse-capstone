@@ -1,0 +1,26 @@
+{
+  "recordedAt": "2026-12-24T05:47:24.125Z",
+  "results": [
+    {
+      "gate": "typecheck",
+      "exitCode": 0
+    },
+    {
+      "gate": "lint",
+      "exitCode": 0
+    },
+    {
+      "gate": "test",
+      "exitCode": 0
+    },
+    {
+      "gate": "test:e2e",
+      "exitCode": 0
+    },
+    {
+      "gate": "build",
+      "exitCode": 0
+    }
+  ],
+  "lintRecheckedAt": "2026-12-24T05:50:03.210Z"
+}

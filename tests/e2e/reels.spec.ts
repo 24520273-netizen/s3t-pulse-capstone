@@ -1,4 +1,3 @@
-import { mkdirSync } from "node:fs";
 import { test, expect } from "@playwright/test";
 import { demoReels } from "../../apps/api/src/data/reels";
 
@@ -67,10 +66,8 @@ for (const width of [320, 1440]) {
       document.documentElement.scrollWidth <= window.innerWidth
     )).toBe(true);
 
-    mkdirSync("evidence/step8", { recursive: true });
-
     await page.screenshot({
-      path: `evidence/step8/reels-${width}-mocked.png`,
+      path: test.info().outputPath(`reels-${width}-mocked.png`),
       fullPage: true
     });
 

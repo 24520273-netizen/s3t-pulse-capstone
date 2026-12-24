@@ -59,4 +59,16 @@ into @s3t-pulse/football for shared frontend/API use.
 Metrics, match-history and fan-reaction components were adapted to
 the capstone theme. The subscription channel was changed to
 s3t-pulse-football to separate capstone events from Homework3.
-Sentry remains scheduled for Step 14.
+The user confirmed Sentry, Lighthouse and Accessibility belong to Step 14.
+
+## Step 12 migration
+
+Lab5 Homework2 `webmcpRegistry.js`, `webmcpCompatibility.js` and
+`useWebMcpTools.js` lifecycle/AbortSignal patterns were adapted to strict TypeScript.
+`telemetryTool.js`, `timelineTool.js`, `appealTool.js` and `appealSecurity.js`
+provided input validation, source identity checks, safe reference handling and
+fail-closed consent sequencing. The capstone tools read its existing services.
+There is no capstone timestamped ban endpoint; the timeline tool says so explicitly.
+The consent/security tests and public/llms.txt documentation patterns were reused.
+The current ToolManager adapter and actual browser modal consent replace the
+old injected-only requestUserInteraction example. Local staging never submits.

@@ -1,0 +1,23 @@
+
+> s3t-pulse-capstone@1.0.0 test
+> npm run build:football && vitest run
+
+
+> s3t-pulse-capstone@1.0.0 build:football
+> npm run build --workspace @s3t-pulse/football
+
+
+> @s3t-pulse/football@1.0.0 build
+> tsc -p tsconfig.json
+
+
+ RUN  v5.1.2 C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT TRIỂN WEB/Lab6_HW/s3t-pulse-capstone
+
+
+ Test Files  47 passed (47)
+      Tests  308 passed (308)
+   Start at  12:46:36
+   Duration  18.20s (environment 50%, import 37%, tests 10%, worker 1%, transform 1%)
+
+    Isolate  47 workers spawned · ~3.72s startup each (spawn + environment, per file)
+             at least ~5.48s faster with isolate: false — reuses workers across files instead of one per file

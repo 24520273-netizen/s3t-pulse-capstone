@@ -1,0 +1,30 @@
+
+ RUN  v5.1.2 C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT TRIỂN WEB/Lab6_HW/s3t-pulse-capstone
+
+ ❯ apps/web/tests/webmcp.test.ts (0 test)
+npm.cmd :
+At line:2 char:102
++ ... ding; try { npm.cmd exec -- vitest run apps/web/tests/webmcp.test.ts  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  apps/web/tests/webmcp.test.ts [ apps/web/tests/webmcp.test.ts ]
+Error: Cannot find module '../src/agent/webmcpRegistry' imported from C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam
+3/PHÁT TRIỂN WEB/Lab6_HW/s3t-pulse-capstone/apps/web/tests/webmcp.test.ts
+ ❯ apps/web/tests/webmcp.test.ts:2:1
+      1| import { afterEach, describe, expect, it, vi } from "vitest";
+      2| import { createWebMcpTools, registerWebMcpTools } from "../src/agent/w…
+       | ^
+      3| import { detectWebMcpSupport } from "../src/agent/webmcpCompatibility";
+      4| import type { BrowserTool } from "../src/agent/webmcpRegistry";
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  no tests
+   Start at  12:36:18
+   Duration  876ms (worker 96%, environment 4%)

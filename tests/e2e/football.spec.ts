@@ -1,4 +1,3 @@
-import { mkdirSync } from "node:fs";
 import { test, expect } from "@playwright/test";
 import { initialDashboard } from "@s3t-pulse/football";
 
@@ -65,12 +64,8 @@ for (const width of [320, 390, 768, 1440]) {
       document.documentElement.scrollWidth <= window.innerWidth
     )).toBe(true);
 
-    mkdirSync("evidence/step10", {
-      recursive: true
-    });
-
     await page.screenshot({
-      path: `evidence/step10/football-${width}-mocked.png`,
+      path: test.info().outputPath(`football-${width}-mocked.png`),
       fullPage: true
     });
 

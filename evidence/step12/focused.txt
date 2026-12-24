@@ -1,0 +1,8 @@
+
+ RUN  v5.1.2 C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT TRIỂN WEB/Lab6_HW/s3t-pulse-capstone
+
+
+ Test Files  1 passed (1)
+      Tests  20 passed (20)
+   Start at  12:36:22
+   Duration  947ms (import 57%, transform 28%, tests 13%, worker 2%)
