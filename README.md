@@ -2,6 +2,9 @@
 
 Lab 6 Mini Project - Web Development
 
+Live staging: [S3T Pulse](https://s3t-pulse.onrender.com).
+Verification and limitations: [Step 16-17 status](docs/STEP16_17_STATUS.md).
+
 ## Overview
 
 A unified full-stack application integrating two tracks:
@@ -27,15 +30,26 @@ All demonstration data must be clearly identified as simulated.
 - [AI failure audit](AI_FAILURE_AUDIT.md)
 - [Source reuse matrix](docs/SOURCE_REUSE.md)
 
-## Status
+## Current status
+
+- Monitoring and CI are configured; live staging is deployed.
+- Local Step 16 quality gates passed.
+- [Verified CI run 3](https://github.com/24520273-netizen/s3t-pulse-capstone/actions/runs/51582832695) passed for commit 59bb465.
+- Login, image upload and second-tab updates were confirmed by the user.
+- Five reels and the uploaded post were observed on staging.
+- Final screenshots/reports and four bonus tasks are deferred.
+- The retained 60 FPS device clip does not fulfill the Handcam POV requirement.
+- See [current verification scope](docs/STEP16_17_STATUS.md) and the existing security review.
+
+## Implementation history
 
 Steps 1-11 remain implemented; Step 12 Browser WebMCP is committed as 6266e1a.
 See docs/STEP12_VERIFICATION.md for native discovery/read execution and clearly
 separated injected runtime/consent tests. Local appeal staging never submits.
 
-Latest authorized scope: Step 13 Custom Developer MCP, Step 14 Dual-Agent
-Integration. See docs/STEP12_14_PLAN.md. No new Sentry, Lighthouse, CI/CD,
-deployment, final submission or Step 15-17 work is included.
+The earlier Steps 12-14 continuation is documented in docs/STEP12_14_PLAN.md.
+Subsequent monitoring, CI, deployment and final documentation are summarized
+in the current status above.
 
 Step 13 provides the three schema-validated audit/proposal tools, restricted
 workspace/origin, secure stdio/HTTP and isolated fixtures. See
@@ -57,5 +71,5 @@ Never place Gemini keys or real .env files in Git.
 - Progress and limitations: [Step 15 status](docs/STEP15_STATUS.md).
 - Dependency review: [Security review](docs/STEP15_SECURITY_REVIEW.md).
 - Local verification: `npm.cmd run verify:quality -- 15`.
-- GitHub Actions verification is pending the first remote run.
+- GitHub Actions verification passed: [run 3](https://github.com/24520273-netizen/s3t-pulse-capstone/actions/runs/51582832695).
 - Final screenshots and exported reports will be collected later.

@@ -37,6 +37,17 @@ No failures were recorded during capstone initialization.
 - Observed: the new combined JavaScript probe failed ESLint because URL lacked an explicit global declaration. Correction: declare URL and rerun ESLint. The actual recheck passes; the original failed attempt remains in evidence/step14/lint-first-attempt.txt. This did not weaken browser or approval checks.
 - Live access resolution: the user's replacement key succeeded. The user explicitly approved the exact fixture patch in chat, relayed to the terminal boundary. Real Gemini completed four model steps and re-audit verified violations 1 -> 0; temporary fixture cleanup passed. The earlier 403 artifacts remain failed historical evidence, never relabeled as successes.
 
+## 2026-12-24 - Step 16 deployment diagnosis
+
+- Observed failure: Render built successfully but the API repeatedly failed during startup.
+- Diagnostic limitation: the original generic startup log concealed the failing configuration field.
+- Guidance correction: the actual Atlas UI used a Legacy URI String switch, which must be enabled to obtain the supported standard URI.
+- Diagnostic evidence: the staged logger identified configuration failure for MONGODB_URI.
+- Correction: use the Atlas-generated mongodb:// URI, preserve its TLS/replica-set options and supply the database credentials privately.
+- Verification: Render became Live on 59bb465; public health returned ok; live status later showed healthy true, delivered 6 and failed 0.
+- The user confirmed authenticated upload and automatic second-tab delivery; the public post was independently observed.
+- Remaining risks: dependency advisories remain recorded; credential rotation and final evidence collection are not claimed complete.
+
 ## Entry Template
 
 - Date:

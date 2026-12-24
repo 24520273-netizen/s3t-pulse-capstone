@@ -2,7 +2,7 @@ import type { Reel } from "../reel-contract.js";
 
 export const handcamReel: Reel = {
   _id: "650000000000000000000060",
-  title: "Self-recorded handcam / 60 FPS source",
+  title: "Self-recorded device demo / 60 FPS source",
   videoUrl: "https://res.cloudinary.com/vtjovhkr/video/upload/f_mp4,vc_h264/v1798110934/IMG_5978.mp4",
   player: "Project owner",
   tournamentStage: "Demo",

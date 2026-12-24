@@ -28,5 +28,5 @@ docs/STEP15_SECURITY_REVIEW.md.
 
 ## CI
 Workflow configured at .github/workflows/ci.yml.
-Live GitHub Actions verification is PENDING.
-Deployment remains for Step 16.
+Live GitHub Actions verification passed. Verified run: https://github.com/24520273-netizen/s3t-pulse-capstone/actions/runs/51582832695
+Live staging and finalization are documented in [Step 16-17 status](STEP16_17_STATUS.md).

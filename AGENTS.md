@@ -53,3 +53,11 @@
 - Remote setup and deployment are guided through user-executed steps.
 - Keep final screenshot/report collection deferred.
 - Record the retained device video separately from the incomplete handcam requirement.
+
+## Step 17 finalization handoff
+- Current scope is staging verification and final documentation consolidation.
+- Current status and verification boundaries are in docs/STEP16_17_STATUS.md.
+- Earlier continuation scope restrictions are historical.
+- Preserve the documented media limitation and dependency findings.
+- Final screenshots/reports and four bonus tasks remain deferred until separately requested.
+- Preserve historical verification records; distinguish local, live and user-reported checks.
