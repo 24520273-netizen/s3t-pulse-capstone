@@ -1,4 +1,4 @@
-﻿import { describe, it, expect, vi } from "vitest";
+import { describe, it, expect, vi } from "vitest";
 import { signCloudinaryUpload } from "../src/cloudinary.js";
 
 const config = {
@@ -11,7 +11,7 @@ describe("Homework 1 - Signed Media Security", () => {
   it("signs authenticated uploads without exposing the secret", () => {
     const result = signCloudinaryUpload(
       config,
-      "lab6-exercise1/user-1/image-1",
+      "s3t-pulse/user-1/image-1",
       "image/png"
     );
 
@@ -34,17 +34,17 @@ describe("Homework 1 - Signed Media Security", () => {
       ) => signCloudinaryUpload(config, id, type);
 
       const original = sign(
-        "lab6-exercise1/user-1/image-1",
+        "s3t-pulse/user-1/image-1",
         "image/png"
       );
 
       const changedId = sign(
-        "lab6-exercise1/user-1/image-2",
+        "s3t-pulse/user-1/image-2",
         "image/png"
       );
 
       const changedType = sign(
-        "lab6-exercise1/user-1/image-1",
+        "s3t-pulse/user-1/image-1",
         "image/jpeg"
       );
 

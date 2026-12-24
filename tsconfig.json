@@ -1,39 +1,40 @@
 {
-    "compilerOptions":  {
-                            "target":  "ES2022",
-                            "lib":  [
-                                        "ES2022",
-                                        "DOM",
-                                        "DOM.Iterable"
-                                    ],
-                            "module":  "ESNext",
-                            "moduleResolution":  "Bundler",
-                            "jsx":  "react-jsx",
-                            "strict":  true,
-                            "noEmit":  true,
-                            "isolatedModules":  true,
-                            "esModuleInterop":  true,
-                            "skipLibCheck":  true,
-                            "resolveJsonModule":  true,
-                            "types":  [
-                                          "node",
-                                          "vite/client"
-                                      ]
-                        },
-    "include":  [
-                    "apps/web/src",
-                    "apps/web/tests",
-                    "apps/api/src",
-                    "apps/api/tests",
-                    "tests/e2e",
-                    "apps/web/vite.config.ts",
-                    "vitest.config.ts",
-                    "playwright.config.ts",
-                    "vitest.mongo.config.ts",
-                    "packages/football/tests"
-                ],
-    "exclude":  [
-                    "**/node_modules",
-                    "**/dist"
-                ]
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noEmit": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "types": [
+      "node",
+      "vite/client"
+    ]
+  },
+  "include": [
+    "apps/web/src",
+    "apps/web/tests",
+    "apps/api/src",
+    "apps/api/tests",
+    "tests/e2e",
+    "apps/web/vite.config.ts",
+    "vitest.config.ts",
+    "playwright.config.ts",
+    "vitest.mongo.config.ts",
+    "packages/football/tests",
+    "vitest.step11.config.ts"
+  ],
+  "exclude": [
+    "**/node_modules",
+    "**/dist"
+  ]
 }

@@ -1,4 +1,6 @@
-﻿import { describe, it, expect, vi } from "vitest";
+// @vitest-environment jsdom
+
+import { describe, it, expect, vi } from "vitest";
 import { createPostSubscriber } from "../src/realtime";
 
 const mocks = vi.hoisted(() => {
@@ -53,7 +55,7 @@ describe("Pusher Frontend SDK", () => {
     );
 
     expect(mocks.subscribe).toHaveBeenCalledWith(
-      "evidence-feed"
+      "s3t-pulse-evidence"
     );
 
     expect(mocks.bind).toHaveBeenCalledWith(
@@ -63,13 +65,21 @@ describe("Pusher Frontend SDK", () => {
 
     cleanup?.();
 
-    expect(mocks.unbind).toHaveBeenCalledExactlyOnceWith(
-      "post-created",
-      handler
+    const readyBinding = mocks.bind.mock.calls.find(
+      ([event]) => event === "pusher:subscription_succeeded"
     );
 
+    expect(readyBinding).toBeDefined();
+    expect(readyBinding?.[1]).toBeTypeOf("function");
+
+    expect(mocks.bind).toHaveBeenCalledTimes(2);
+    expect(mocks.unbind).toHaveBeenCalledTimes(2);
+
+    expect(mocks.unbind.mock.calls)
+      .toEqual(mocks.bind.mock.calls);
+
     expect(mocks.unsubscribe).toHaveBeenCalledExactlyOnceWith(
-      "evidence-feed"
+      "s3t-pulse-evidence"
     );
 
     expect(mocks.disconnect).toHaveBeenCalledTimes(1);

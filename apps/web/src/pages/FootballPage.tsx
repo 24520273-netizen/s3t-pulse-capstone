@@ -1,58 +1,13 @@
-import { useEffect, useState } from "react";
-import type { DashboardState } from "@s3t-pulse/football";
 import { fetchFootball } from "../services/football";
+import { createInvalidationSubscriber } from "../services/live";
+import { useLiveResource } from "../hooks/useLiveResource";
 import { FootballDashboard } from "../features/football/FootballDashboard";
-import { createDashboardSubscriber } from "../features/football/realtime";
 import styles from "../styles/Football.module.css";
 
-const mockMode =
-  import.meta.env.DEV &&
-  import.meta.env.VITE_AUTH_MODE === "mock";
-
-const subscribe = mockMode
-  ? undefined
-  : createDashboardSubscriber(
-      import.meta.env.VITE_PUSHER_KEY,
-      import.meta.env.VITE_PUSHER_CLUSTER
-    );
-
-interface LoadResult {
-  attempt: number;
-  status: "success" | "error";
-  dashboard: DashboardState | null;
-}
+const subscribe = createInvalidationSubscriber("football");
 
 export function FootballPage() {
-  const [attempt, setAttempt] = useState(0);
-  const [result, setResult] = useState<LoadResult | null>(null);
-
-  useEffect(() => {
-    const controller = new AbortController();
-
-    fetchFootball(controller.signal)
-      .then(dashboard => {
-        if (!controller.signal.aborted) {
-          setResult({
-            attempt,
-            status: "success",
-            dashboard
-          });
-        }
-      })
-      .catch(() => {
-        if (!controller.signal.aborted) {
-          setResult({
-            attempt,
-            status: "error",
-            dashboard: null
-          });
-        }
-      });
-
-    return () => controller.abort();
-  }, [attempt]);
-
-  const current = result?.attempt === attempt ? result : null;
+  const result = useLiveResource(fetchFootball, subscribe);
 
   return (
     <main className={styles.dashboard}>
@@ -66,27 +21,25 @@ export function FootballPage() {
         </p>
       </header>
 
-      {!current && (
+      {result.status === "loading" && (
         <p role="status">Loading football dashboard...</p>
       )}
 
-      {current?.status === "error" && (
+      {(result.status === "error" || result.stale) && (
         <section>
-          <p role="alert">Unable to load football dashboard.</p>
-          <button
-            type="button"
-            onClick={() => setAttempt(previous => previous + 1)}
-          >
+          <p role="alert">
+            Unable to refresh football dashboard.
+          </p>
+          <button type="button" onClick={result.retry}>
             Retry
           </button>
         </section>
       )}
 
-      {current?.status === "success" && current.dashboard && (
+      {result.data && (
         <FootballDashboard
-          key={attempt}
-          initialState={current.dashboard}
-          {...(subscribe ? { subscribe } : {})}
+          initialState={result.data}
+          currentState={result.data}
         />
       )}
     </main>

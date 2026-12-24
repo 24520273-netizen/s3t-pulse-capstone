@@ -1,0 +1,12 @@
+﻿
+> s3t-pulse-capstone@1.0.0 typecheck
+> npm run build:football && tsc --noEmit
+
+
+> s3t-pulse-capstone@1.0.0 build:football
+> npm run build --workspace @s3t-pulse/football
+
+
+> @s3t-pulse/football@1.0.0 build
+> tsc -p tsconfig.json
+

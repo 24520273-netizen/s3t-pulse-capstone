@@ -32,6 +32,11 @@ import type { PostRecord } from "./media.js";
 
 type RuntimeDependencies = AppDependencies & {
   cloudinary: CloudinaryPort;
+  liveStatus?: () => {
+    healthy: boolean;
+    delivered: number;
+    failed: number;
+  };
   football?: FootballStore;
   endorsements?: EndorsementStore;
   reels?: ReelStore;
@@ -124,6 +129,17 @@ export function createApp(deps: RuntimeDependencies) {
     strict: true
   }));
 
+  app.get("/api/live", (_req, res) => {
+    const status = deps.liveStatus?.();
+
+    if (!status) {
+      res.status(503).json({ healthy: false });
+      return;
+    }
+
+    res.status(status.healthy ? 200 : 503).json(status);
+  });
+
   app.get("/api/health", (_req, res) => {
     res.json({ status: "ok" });
   });
@@ -136,7 +152,7 @@ export function createApp(deps: RuntimeDependencies) {
 
   app.use("/api/v2", createEndorsementRouter(req => authenticate(req, deps), deps.endorsements));
 
-  app.use("/api/v2/football", createFootballRouter(deps.football));
+  app.use("/api/v2/football", createFootballRouter(deps.football, req => authenticate(req, deps)));
 
   // Request a signed upload URL.
   app.post("/api/v2/media/sign", async (req, res) => {
@@ -150,7 +166,7 @@ export function createApp(deps: RuntimeDependencies) {
       .digest("hex");
 
     const publicId =
-      `lab6-exercise1/${ownerKey}/${uploadId}`;
+      `s3t-pulse/${ownerKey}/${uploadId}`;
 
     const signed = deps.cloudinary.sign(
       publicId,

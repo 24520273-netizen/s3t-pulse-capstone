@@ -8,12 +8,14 @@ import { FanReactions } from "./components/FanReactions";
 
 export function FootballDashboard({
   initialState,
+  currentState,
   subscribe
 }: {
   initialState: DashboardState;
+  currentState?: DashboardState;
   subscribe?: SubscribeToDashboard;
 }) {
-  const [state, dispatch] = useReducer(
+  const [localState, dispatch] = useReducer(
     applyDashboardEvent,
     initialState
   );
@@ -24,9 +26,7 @@ export function FootballDashboard({
     let active = true;
 
     const unsubscribe = subscribe(data => {
-      if (active) {
-        dispatch(data);
-      }
+      if (active) dispatch(data);
     });
 
     return () => {
@@ -34,6 +34,8 @@ export function FootballDashboard({
       unsubscribe();
     };
   }, [subscribe]);
+
+  const state = currentState ?? localState;
 
   return (
     <>

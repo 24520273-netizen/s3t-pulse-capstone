@@ -1,4 +1,4 @@
-﻿import { describe, it, expect, vi } from "vitest";
+import { describe, it, expect, vi } from "vitest";
 import { createPusherPublisher } from "../src/realtime.js";
 
 const mocks = vi.hoisted(() => ({
@@ -58,7 +58,7 @@ describe("Pusher Backend SDK", () => {
     });
 
     expect(mocks.trigger).toHaveBeenCalledExactlyOnceWith(
-      "evidence-feed",
+      "s3t-pulse-evidence",
       "post-created",
       {
         _id: "post-1",

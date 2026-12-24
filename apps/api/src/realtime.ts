@@ -1,4 +1,4 @@
-﻿import Pusher from "pusher";
+import Pusher from "pusher";
 import type { PostRecord } from "./media.js";
 
 interface PusherEnvironment {
@@ -38,7 +38,7 @@ export function createPusherPublisher(
     }
 
     await pusher.trigger(
-      "evidence-feed",
+      "s3t-pulse-evidence",
       "post-created",
       {
         _id: post._id,

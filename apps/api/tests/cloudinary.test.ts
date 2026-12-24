@@ -1,4 +1,4 @@
-﻿import { describe, it, expect } from "vitest";
+import { describe, it, expect } from "vitest";
 import { v2 as cloudinary } from "cloudinary";
 import { signCloudinaryUpload } from "../src/cloudinary.js";
 
@@ -12,7 +12,7 @@ describe("Cloudinary Signed Upload", () => {
   it("generates signed direct upload parameters", () => {
     const result = signCloudinaryUpload(
       config,
-      "lab6-exercise1/test-image",
+      "s3t-pulse/test-image",
       "image/png"
     );
 
@@ -23,7 +23,7 @@ describe("Cloudinary Signed Upload", () => {
     );
 
     expect(result.fields.public_id)
-      .toBe("lab6-exercise1/test-image");
+      .toBe("s3t-pulse/test-image");
 
     expect(result.fields.api_key).toBe("test-key");
     expect(result.fields.signature).toBeTruthy();
@@ -38,7 +38,7 @@ describe("Cloudinary Signed Upload", () => {
   it("signs all server-controlled upload parameters", () => {
     const result = signCloudinaryUpload(
       config,
-      "lab6-exercise1/test-image",
+      "s3t-pulse/test-image",
       "image/png"
     );
 

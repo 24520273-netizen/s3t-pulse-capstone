@@ -1,0 +1,23 @@
+{
+  "diagnosticCompleted": true,
+  "issues": [
+    {
+      "route": "/evidence",
+      "kind": "warning",
+      "message": "WebSocket connection to 'wss://ws-[REDACTED].pusher.com/app/[REDACTED]?[QUERY REDACTED]' failed: WebSocket is closed before the connection is established.",
+      "source": "http://127.0.0.1:5173/node_modules/.vite/deps/pusher-js.js?[QUERY REDACTED]"
+    },
+    {
+      "route": "/reels",
+      "kind": "warning",
+      "message": "WebSocket connection to 'wss://ws-[REDACTED].pusher.com/app/[REDACTED]?[QUERY REDACTED]' failed: WebSocket is closed before the connection is established.",
+      "source": "http://127.0.0.1:5173/node_modules/.vite/deps/pusher-js.js?[QUERY REDACTED]"
+    },
+    {
+      "route": "/football",
+      "kind": "warning",
+      "message": "WebSocket connection to 'wss://ws-[REDACTED].pusher.com/app/[REDACTED]?[QUERY REDACTED]' failed: WebSocket is closed before the connection is established.",
+      "source": "http://127.0.0.1:5173/node_modules/.vite/deps/pusher-js.js?[QUERY REDACTED]"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-﻿import { v2 as cloudinary } from "cloudinary";
+import { v2 as cloudinary } from "cloudinary";
 import type { ImageType } from "./media.js";
 
 export interface CloudinaryConfig {
@@ -24,7 +24,7 @@ export function signCloudinaryUpload(
   publicId: string,
   contentType: ImageType
 ): CloudinaryUpload {
-  if (!/^lab6-exercise1\/[a-zA-Z0-9/_-]+$/.test(publicId)) {
+  if (!/^s3t-pulse\/[a-zA-Z0-9/_-]+$/.test(publicId)) {
     throw new Error("Invalid public ID");
   }
 

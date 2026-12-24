@@ -1,0 +1,8 @@
+{
+  "checkedAt": "2026-12-24T03:42:23.584Z",
+  "host": "127.0.0.1",
+  "port": 27018,
+  "setName": "s3t-rs",
+  "writablePrimary": true,
+  "purpose": "Local capstone integration testing"
+}

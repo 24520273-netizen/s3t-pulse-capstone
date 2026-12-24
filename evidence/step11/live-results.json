@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "measuredAt": "2026-12-24T04:21:00.928Z",
+  "url": "http://127.0.0.1:5173",
+  "checks": {
+    "authentication": {
+      "anonymousHttp": 401,
+      "invalidTokenHttp": 401
+    },
+    "media": {
+      "signedUploadAndPostCreated": true,
+      "twoSessionsReceivedPost": true,
+      "postVisibleAfterReload": true,
+      "postIdRecorded": true
+    },
+    "endorsement": {
+      "twoSessionsShowCount": 1,
+      "duplicateHttp": 409,
+      "storedCount": 1
+    },
+    "football": {
+      "before": 4,
+      "after": 5,
+      "sessionObservationMs": [
+        484,
+        490
+      ],
+      "duplicateHttp": 200,
+      "reactionCountPerSession": 1,
+      "visibleAfterReload": true
+    }
+  },
+  "changeStreamWorker": {
+    "healthy": true,
+    "delivered": 6,
+    "failed": 0
+  },
+  "sessions": [
+    {
+      "session": "A",
+      "consoleIssues": 0,
+      "observedPostEvent": true,
+      "observedChangeNotification": true
+    },
+    {
+      "session": "B",
+      "consoleIssues": 0,
+      "observedPostEvent": true,
+      "observedChangeNotification": true
+    }
+  ]
+}

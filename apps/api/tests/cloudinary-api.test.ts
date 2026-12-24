@@ -1,4 +1,4 @@
-﻿import { describe, it, expect, vi } from "vitest";
+import { describe, it, expect, vi } from "vitest";
 import request from "supertest";
 import { createApp } from "../src/app.js";
 import type { UploadTicket } from "../src/media.js";
@@ -378,7 +378,7 @@ describe("Homework 1 - Upload Ticket Contract", () => {
       .expect(200);
 
     expect(cloudinary.sign).toHaveBeenCalledWith(
-      expect.stringMatching(/^lab6-exercise1\//),
+      expect.stringMatching(/^s3t-pulse\//),
       contentType
     );
   });

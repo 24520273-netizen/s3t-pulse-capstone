@@ -1,3 +1,5 @@
+import type { SubscribeToPosts } from "./realtime";
+import { deferEffectResource } from "./hooks/deferEffectResource";
 import { ClientAuthProvider } from "./context/ClientAuthContext";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
@@ -12,13 +14,20 @@ import { submitDossierAppeal } from "./services/appeals";
 import "./style.css";
 const mockMode = import.meta.env.DEV && import.meta.env.VITE_AUTH_MODE === "mock";
 const auth = mockMode ? createMockAuth() : createFirebaseAuth();
-const subscribeToPosts = mockMode ? undefined : createPostSubscriber(
+const immediatePostSubscriber = mockMode ? undefined : createPostSubscriber(
   import.meta.env.VITE_PUSHER_KEY, import.meta.env.VITE_PUSHER_CLUSTER
 );
 const submitAppeal: AppealSubmitter = (values, signal) => submitDossierAppeal(values, signal, async () => {
   if (!auth) throw new Error("Authentication required");
   return auth.getToken();
 });
+const subscribeToPosts: SubscribeToPosts | undefined =
+  immediatePostSubscriber
+    ? handler => deferEffectResource(
+        () => immediatePostSubscriber(handler)
+      )
+    : undefined;
+
 const root = document.getElementById("root");
 if (!root) throw new Error("Root element not found");
 createRoot(root).render(

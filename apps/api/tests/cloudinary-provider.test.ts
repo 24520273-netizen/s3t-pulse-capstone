@@ -1,4 +1,4 @@
-﻿import { describe, it, expect, vi, afterEach } from "vitest";
+import { describe, it, expect, vi, afterEach } from "vitest";
 import { createCloudinaryProvider } from "../src/cloudinary.js";
 import type { UploadTicket } from "../src/media.js";
 
@@ -18,7 +18,7 @@ vi.mock("cloudinary", () => ({
   }
 }));
 
-const publicId = "lab6-exercise1/user-1/upload-1";
+const publicId = "s3t-pulse/user-1/upload-1";
 const mediaUrl = "https://res.cloudinary.com/test/image/authenticated/image.png";
 
 const ticket: UploadTicket = {
