@@ -1,14 +1,15 @@
 # Source Reuse Matrix
 
 Source paths are relative to the outer Lab6_HW workspace.
-The listed modules are candidates, not yet migrated or verified.
+The table records initial reuse candidates; the dated migration entries below
+describe actual adaptations and evidence. Sentry remains deferred by user scope.
 
 | Source | Reuse target | Planned integration |
 |---|---|---|
 | Lab6_HW/Homework1/client | apps/web | Evidence feed, stories, auth, upload |
 | Lab6_HW/Homework1/server | apps/api | Express, Firebase, Cloudinary, MongoDB, Pusher |
 | Lab6_HW/Homework2 | packages/mcp-audit | MCP tools, approval, agent loop, QA |
-| Lab6_HW/Homework3/client | apps/web | Football dashboard, reducer, Sentry |
+| Lab6_HW/Homework3/client | apps/web | Football dashboard/reducer; Sentry deferred |
 | Lab6_HW/Homework3/e2e | tests/e2e | Dashboard and realtime tests |
 | Reference/Lab4-HW1 | apps/web | Routing and accessible layouts |
 | Reference/Lab4-HW2 | apps/api | REST API patterns |

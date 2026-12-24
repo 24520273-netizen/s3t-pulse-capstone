@@ -43,5 +43,11 @@ packages/mcp-audit/README.md and docs/STEP13_VERIFICATION.md. Mongoose 8 depende
 mitigations and remaining raw audit findings are documented in
 STEP13_DEPENDENCY_REMEDIATION.md under docs.
 
-Step 14 adds the bounded agent and human-approved self-healing separately after
-the server commit's gates pass. Never place Gemini keys or real .env files in Git.
+Step 13 is committed as 5da19ee, verified independently with 401 unit tests and
+11 E2E. Step 14 adds the bounded agent and human-approved self-healing: live
+Gemini completed four model steps, fixture violations 1 -> 0, with exact user
+approval and cleanup. Native Browser WebMCP and Developer MCP also pass a
+combined read-only probe on the same real local capstone. See
+[Step 14 verification](docs/STEP14_VERIFICATION.md) and
+[continuation handoff](docs/CONTINUATION_HANDOFF.md) for evidence and limitations.
+Never place Gemini keys or real .env files in Git.

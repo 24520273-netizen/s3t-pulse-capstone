@@ -10,6 +10,11 @@ All contracts are initially pending verification.
 - Step 13: C33-C35 server implementations and local regressions are present.
   Mongoose 8 dependency mitigation and remaining raw audit findings are recorded in
   docs/STEP13_DEPENDENCY_REMEDIATION.md.
+- Step 14: C36-C39 implemented and verified with 466 unit/integration tests,
+  11 E2E, actual native browser/developer MCP on the same capstone, and live
+  Gemini with explicit user-approved fixture repair (four steps, violations
+  1 -> 0, cleanup verified). See docs/STEP14_VERIFICATION.md. Sentry, Lighthouse,
+  CI/CD and deployment remain deferred by the user's latest scope.
 - The latest user instruction assigns Custom Developer MCP to Step 13 and
   Dual-Agent Integration, ToolLoopAgent and self-healing QA to Step 14. See
   docs/STEP12_14_PLAN.md. Step 15-17 work remains outside this continuation.

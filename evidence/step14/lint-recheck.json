@@ -1,0 +1,6 @@
+{
+  "recordedAt": "2026-12-24T07:14:58.789Z",
+  "gate": "lint",
+  "exitCode": 0,
+  "correction": "Declare URL global used by the JavaScript probe"
+}

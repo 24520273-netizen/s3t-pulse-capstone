@@ -6,7 +6,8 @@
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "mcp:stdio": "tsx server/src/transports/stdio.ts",
-    "mcp:http": "tsx server/src/transports/http-entry.ts"
+    "mcp:http": "tsx server/src/transports/http-entry.ts",
+    "qa:live": "tsx qa/src/live-entry.ts"
   },
   "dependencies": {
     "@modelcontextprotocol/client": "2.5.0",

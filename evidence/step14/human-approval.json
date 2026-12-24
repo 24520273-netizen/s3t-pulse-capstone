@@ -1,0 +1,7 @@
+{
+  "recordedAt": "2026-12-24T07:05:06.125Z",
+  "source": "Explicit user message in this session",
+  "approvalId": "6d43273c-d4cc-417c-8675-d4e623f1db12",
+  "decision": "approve",
+  "scope": "Only temporary fixture index.html: add alt=\"Demo logo\" to the existing logo image; re-audit and clean up. No production source repair authorized."
+}

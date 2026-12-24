@@ -9,7 +9,9 @@
     "declaration": true
   },
   "include": [
-    "server/src/**/*.ts"
+    "server/src/**/*.ts",
+    "agent/src/**/*.ts",
+    "qa/src/**/*.ts"
   ],
   "exclude": [
     "**/tests/**",

@@ -1,0 +1,28 @@
+{
+  "recordedAt": "2026-12-24T07:03:11.127Z",
+  "verification": "Live Gemini model, real MCP/Playwright and explicit user approval in chat relayed to the terminal decision boundary",
+  "protocol": "modern",
+  "result": {
+    "status": "repaired",
+    "steps": 4,
+    "patch": {
+      "path": "index.html",
+      "before": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Lab 6 - AI QA Demo</title>\n  <link rel=\"stylesheet\" href=\"/styles.css\">\n  <script src=\"/app.js\" defer></script>\n</head>\n<body>\n  <main>\n    <img src=\"logo.svg\">\n\n    <h1>AI-Powered Web QA</h1>\n\n    <p>\n      A demonstration of MCP-based accessibility,\n      performance and automated repair workflows.\n    </p>\n\n    <button id=\"check-button\">Run UI Check</button>\n\n    <p id=\"status\" role=\"status\">Ready for inspection.</p>\n  </main>\n</body>\n</html>\n",
+      "after": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Lab 6 - AI QA Demo</title>\n  <link rel=\"stylesheet\" href=\"/styles.css\">\n  <script src=\"/app.js\" defer></script>\n</head>\n<body>\n  <main>\n    <img src=\"logo.svg\" alt=\"Demo logo\">\n\n    <h1>AI-Powered Web QA</h1>\n\n    <p>\n      A demonstration of MCP-based accessibility,\n      performance and automated repair workflows.\n    </p>\n\n    <button id=\"check-button\">Run UI Check</button>\n\n    <p id=\"status\" role=\"status\">Ready for inspection.</p>\n  </main>\n</body>\n</html>\n",
+      "diff": "--- a/index.html\n+++ b/index.html\n@@ -9,7 +9,7 @@\n </head>\n <body>\n   <main>\n-    <img src=\"logo.svg\">\n+    <img src=\"logo.svg\" alt=\"Demo logo\">\n \n     <h1>AI-Powered Web QA</h1>\n \n"
+    },
+    "before": {
+      "protocol": "legacy",
+      "snapshot": "### Page\n- Page URL: http://127.0.0.1:58362/\n- Page Title: Lab 6 - AI QA Demo\n### Snapshot r2\n```yaml\n- main [ref=e2] [box=370,147,540,427]:\n  - heading \"AI-Powered Web QA\" [level=1] [ref=e4] [box=410,308,460,37]\n  - paragraph [ref=e5] [box=410,367,460,51]: A demonstration of MCP-based accessibility, performance and automated repair workflows.\n  - button \"Run UI Check\" [ref=e6] [cursor=pointer] [box=566,434,148,42]\n  - status [ref=e7] [box=410,492,460,26]: Ready for inspection.\n```",
+      "includesLayoutBoxes": true
+    },
+    "after": {
+      "protocol": "legacy",
+      "snapshot": "### Page\n- Page URL: http://127.0.0.1:58362/\n- Page Title: Lab 6 - AI QA Demo\n### Snapshot r2\n```yaml\n- main [ref=e2] [box=370,147,540,427]:\n  - img \"Demo logo\" [ref=e3] [box=592,187,96,96]\n  - heading \"AI-Powered Web QA\" [level=1] [ref=e4] [box=410,308,460,37]\n  - paragraph [ref=e5] [box=410,367,460,51]: A demonstration of MCP-based accessibility, performance and automated repair workflows.\n  - button \"Run UI Check\" [ref=e6] [cursor=pointer] [box=566,434,148,42]\n  - status [ref=e7] [box=410,492,460,26]: Ready for inspection.\n```",
+      "includesLayoutBoxes": true
+    },
+    "violationsBefore": 1,
+    "violationsAfter": 0
+  },
+  "approvalEvidence": "human-approval.json"
+}

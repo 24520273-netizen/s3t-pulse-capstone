@@ -1,0 +1,31 @@
+{
+  "recordedAt": "2026-12-24T07:17:35.717Z",
+  "results": [
+    {
+      "gate": "typecheck",
+      "exitCode": 0
+    },
+    {
+      "gate": "lint",
+      "exitCode": 0,
+      "initialExitCode": 1,
+      "recheckedAt": "2026-12-24T07:14:58.789Z",
+      "recheckLog": "lint-recheck.txt",
+      "initialLog": "lint-first-attempt.txt"
+    },
+    {
+      "gate": "test",
+      "exitCode": 0
+    },
+    {
+      "gate": "test:e2e",
+      "exitCode": 0
+    },
+    {
+      "gate": "build",
+      "exitCode": 0
+    }
+  ],
+  "originalAggregateExitCode": 1,
+  "note": "Final individual gates after URL-global correction; the original aggregate attempt remains recorded as a failure."
+}

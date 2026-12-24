@@ -1,0 +1,8 @@
+{
+  "recordedAt": "2026-12-24T06:56:15.708Z",
+  "status": "FAIL",
+  "provider": "Google GenAI SDK",
+  "category": "permission-denied",
+  "statusCode": 403,
+  "sourceMutations": 0
+}

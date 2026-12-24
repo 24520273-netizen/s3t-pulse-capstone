@@ -23,13 +23,19 @@ No failures were recorded during capstone initialization.
 - Verification: focused MCP/agent tests and final gates are recorded in evidence/step13. No SDK API or test result was invented.
 - Observed: real stdio tests exceeded their existing deadlines in the full suite when starting the source through tsx and eagerly importing TypeScript/Playwright.
 - Correction: lazy-load the heavy tool implementations, build the MCP workspace before tests, and test its actual production stdio entry. Limit concurrent workers on the shared Windows host. Assertions and timeouts remain unchanged. The focused built-entry checks pass in 1.1-2.3 seconds; full regression evidence is recorded separately.
-- Original verification blockers were missing Gemini configuration and inherited dependency advisories. The continuation now has local configuration, but Google returns HTTP 403; version audit findings remain visible after Mongoose 8 mitigation.
+- Original verification blockers were missing Gemini configuration and inherited dependency advisories. Version audit findings remain visible after Mongoose 8 mitigation; live access was resolved later with the user's replacement key.
 
 ## 2026-12-24 - Step 13 continuation corrections
 
 - Observed: an inline PowerShell/node preflight lost JavaScript quotes before execution, so it produced a syntax error and did not inspect configuration. Correction: use a literal here-string piped to node. The successful check prints booleans only; no credential values were exposed.
 - Observed: npm install retained MongoDB 6.20.0 after adding the scoped override; npm ls detected the invalid resolution. Correction: npm update mongodb resolved 6.22.0. The actual installed tree and lockfile delta are recorded in dependency-remediation.json; no unverified install success was treated as remediation.
 - Live workflow diagnostics initially withheld all details and could not distinguish authorization from local workflow failures. Correction: fixed diagnostic labels and numeric HTTP status extraction, with tests ensuring raw SDK bodies and credential-like values are never serialized. Both AI SDK and native Google SDK requests independently report 403 PERMISSION_DENIED. This external authorization failure is not presented as a passing live verification.
+
+## 2026-12-24 - Step 14 integration verification
+
+- The user changed the final scope back to Step 13 Custom Developer MCP and Step 14 Dual-Agent Integration. The existing pending changes were split; Step 13's exact staged tree was exported and independently passed its 401-test/11-E2E gates before commit. The earlier shared RED capture retains its actual provenance rather than being reconstructed to match the new numbering.
+- Observed: the new combined JavaScript probe failed ESLint because URL lacked an explicit global declaration. Correction: declare URL and rerun ESLint. The actual recheck passes; the original failed attempt remains in evidence/step14/lint-first-attempt.txt. This did not weaken browser or approval checks.
+- Live access resolution: the user's replacement key succeeded. The user explicitly approved the exact fixture patch in chat, relayed to the terminal boundary. Real Gemini completed four model steps and re-audit verified violations 1 -> 0; temporary fixture cleanup passed. The earlier 403 artifacts remain failed historical evidence, never relabeled as successes.
 
 ## Entry Template
 

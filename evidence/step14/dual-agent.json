@@ -1,0 +1,75 @@
+{
+  "recordedAt": "2026-12-24T07:12:18.790Z",
+  "status": "PASS",
+  "verification": "Actual native Browser WebMCP and real Developer MCP on the same local production build/API; no injected runtime, HTTP mock or model",
+  "browserVersion": "160.0.8195.19",
+  "browserTools": {
+    "runtime": "native document.modelContext",
+    "tools": [
+      "compareBanTimeline",
+      "draftCommunityAppeal",
+      "queryEvidenceTelemetry"
+    ],
+    "timeline": {
+      "ok": true,
+      "data": {
+        "dossier": {
+          "id": "himass",
+          "playerName": "Himass",
+          "caseId": "DEMO-001",
+          "category": "Sample review A",
+          "reviewStage": "Initial assessment",
+          "status": "Under review",
+          "summary": "Fictional case record for demonstrating the tribunal workflow.",
+          "evidence": [
+            "Sample review document A",
+            "Sample match record A",
+            "Sample appeal statement A"
+          ]
+        },
+        "timestampComparisonAvailable": false,
+        "disclaimer": "Fictional teaching dossier. No ban or handcam timeline was verified."
+      }
+    },
+    "telemetry": {
+      "ok": true,
+      "data": {
+        "reel": {
+          "_id": "650000000000000000000004",
+          "title": "TanVuu / Group - demo archive",
+          "videoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+          "player": "TanVuu",
+          "tournamentStage": "Group",
+          "zone": "NA",
+          "fps": 52,
+          "verticalRecoilDeg": 15.1,
+          "syncOffsetMs": 12,
+          "sourceType": "synthetic",
+          "sourceUrl": "https://interactive-examples.mdn.mozilla.net/pages/tabbed/video.html",
+          "sourceNote": "Flower sample video for UI testing only. Not esports or handcam footage. All telemetry values are synthetic.",
+          "endorsements": 0
+        },
+        "fpsStability": "DESYNC",
+        "disclaimer": "Synthetic teaching telemetry; not verified gameplay evidence."
+      }
+    }
+  },
+  "developer": {
+    "protocol": "modern",
+    "tools": [
+      "audit_wcag_route",
+      "propose_a11y_patch",
+      "scan_env_secrets"
+    ],
+    "audit": {
+      "url": "http://127.0.0.1:5185/dossier/himass",
+      "violationCount": 0,
+      "violations": []
+    },
+    "unsupportedProductionRepairRejected": true
+  },
+  "pageErrorCount": 0,
+  "productionSourceUnchanged": true,
+  "mutations": 0,
+  "limit": "Four audit rule families; no Lighthouse/full WCAG or remote Sentry verification claimed. Consent/denial coverage remains separately identified in automated tests."
+}

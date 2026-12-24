@@ -1,0 +1,9 @@
+
+> s3t-pulse-capstone@1.0.0 lint
+> eslint .
+
+
+C:\Users\Admin\OneDrive\Tài liệu\HK1-Nam 3\PHÁT TRIỂN WEB\Lab6_HW\s3t-pulse-capstone\scripts\probe-dual-agents.mjs
+  60:62  error  'URL' is not defined  no-undef
+
+✖ 1 problem (1 error, 0 warnings)

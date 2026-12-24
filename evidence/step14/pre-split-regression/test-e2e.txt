@@ -1,0 +1,42 @@
+
+> s3t-pulse-capstone@1.0.0 test:e2e
+> npm run build:football && playwright test
+
+
+> s3t-pulse-capstone@1.0.0 build:football
+> npm run build --workspace @s3t-pulse/football
+
+
+> @s3t-pulse/football@1.0.0 build
+> tsc -p tsconfig.json
+
+
+Running 11 tests using 6 workers
+
+  ok  1 [chromium] › tests\e2e\endorsement.spec.ts:4:1 › authenticated endorsement updates count once (mocked HTTP) (11.9s)
+  ok  2 [chromium] › tests\e2e\webmcp.spec.ts:3:1 › browser tools register, read HTTP data, reject then confirm a local draft (injected WebMCP runtime) (12.0s)
+  ok  6 [chromium] › tests\e2e\football.spec.ts:5:3 › football dashboard is responsive at 320px (mocked HTTP) (9.5s)
+  ok  3 [chromium] › tests\e2e\dossier.spec.ts:2:1 › dossier route submits an authenticated demonstration appeal (mocked HTTP) (12.3s)
+  ok  4 [chromium] › tests\e2e\exercise1.spec.ts:3:1 › Cloudinary signed direct upload and post creation (12.6s)
+  ok  5 [chromium] › tests\e2e\reels.spec.ts:5:3 › reels filters and playback work at 320px (mocked) (13.5s)
+  ok  7 [chromium] › tests\e2e\webmcp.spec.ts:42:1 › llms discovery is served and manual navigation works without a compatible runtime (2.3s)
+  ok  8 [chromium] › tests\e2e\football.spec.ts:5:3 › football dashboard is responsive at 390px (mocked HTTP) (2.6s)
+  ok  9 [chromium] › tests\e2e\reels.spec.ts:5:3 › reels filters and playback work at 1440px (mocked) (2.9s)
+  ok 10 [chromium] › tests\e2e\football.spec.ts:5:3 › football dashboard is responsive at 768px (mocked HTTP) (2.1s)
+  ok 11 [chromium] › tests\e2e\football.spec.ts:5:3 › football dashboard is responsive at 1440px (mocked HTTP) (1.8s)
+
+  11 passed (32.6s)
+[WebServer] (node:37308) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+(node:25236) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:3812) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:31800) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:33032) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:26512) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:34340) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)

@@ -1,0 +1,8 @@
+{
+  "recordedAt": "2026-12-24T06:50:15.813Z",
+  "status": "FAIL",
+  "stage": "browser-and-model-workflow",
+  "category": "workflow-error",
+  "statusCode": 403,
+  "reason": "Live workflow did not complete; no PASS is claimed. Raw SDK errors withheld to protect credentials."
+}
