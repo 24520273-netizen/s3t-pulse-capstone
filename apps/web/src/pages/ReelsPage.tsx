@@ -30,8 +30,8 @@ export function ReelsPage() {
     <main className={styles.page}>
       <h1>Video Reels</h1>
       <p>
-        Fictional demonstration archive. Sample videos and telemetry
-        are not evidence of real events.
+        Demonstration archive. Self-recorded and sample videos
+        use simulated HUD telemetry, not measured gameplay data.
       </p>
 
       {status === "loading" && (

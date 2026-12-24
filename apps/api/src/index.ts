@@ -1,3 +1,4 @@
+import { fileURLToPath } from "node:url";
 import { SignatureModel, createMongoEndorsementStore } from "./endorsements.js";
 import { ReelModel, createMongoReelStore } from "./reels.js";
 import { AppealModel, createMongoAppealStore } from "./appeals.js";
@@ -50,9 +51,11 @@ async function main() {
         apiKey: config.CLOUDINARY_API_KEY,
         apiSecret: config.CLOUDINARY_API_SECRET
       })
-    });
+    }, config.SERVE_WEB ? {
+      webRoot: fileURLToPath(new URL("../../web/dist/", import.meta.url))
+    } : {});
 
-    const server = app.listen(config.PORT, "127.0.0.1", () => {
+    const server = app.listen(config.PORT, config.HOST, () => {
       console.info(`Capstone API listening on port ${config.PORT}`);
       console.info("MongoDB persistence and Change Streams enabled");
     });

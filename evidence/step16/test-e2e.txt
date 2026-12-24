@@ -1,0 +1,28 @@
+
+> s3t-pulse-capstone@1.0.0 test:e2e
+> npm run build:football && playwright test
+
+
+> s3t-pulse-capstone@1.0.0 build:football
+> npm run build --workspace @s3t-pulse/football
+
+
+> @s3t-pulse/football@1.0.0 build
+> tsc -p tsconfig.json
+
+
+Running 11 tests using 6 workers
+
+  ✓   4 [chromium] › tests\e2e\endorsement.spec.ts:4:1 › authenticated endorsement updates count once (mocked HTTP) (1.6s)
+  ✓   2 [chromium] › tests\e2e\webmcp.spec.ts:3:1 › browser tools register, read HTTP data, reject then confirm a local draft (injected WebMCP runtime) (1.6s)
+  ✓   1 [chromium] › tests\e2e\exercise1.spec.ts:3:1 › Cloudinary signed direct upload and post creation (1.7s)
+  ✓   3 [chromium] › tests\e2e\dossier.spec.ts:2:1 › dossier route submits an authenticated demonstration appeal (mocked HTTP) (1.7s)
+  ✓   6 [chromium] › tests\e2e\football.spec.ts:5:3 › football dashboard is responsive at 320px (mocked HTTP) (1.3s)
+  ✓   5 [chromium] › tests\e2e\reels.spec.ts:5:3 › reels filters and playback work at 320px (mocked) (1.9s)
+  ✓   7 [chromium] › tests\e2e\webmcp.spec.ts:42:1 › llms discovery is served and manual navigation works without a compatible runtime (507ms)
+  ✓   8 [chromium] › tests\e2e\football.spec.ts:5:3 › football dashboard is responsive at 390px (mocked HTTP) (627ms)
+  ✓   9 [chromium] › tests\e2e\reels.spec.ts:5:3 › reels filters and playback work at 1440px (mocked) (859ms)
+  ✓  10 [chromium] › tests\e2e\football.spec.ts:5:3 › football dashboard is responsive at 768px (mocked HTTP) (557ms)
+  ✓  11 [chromium] › tests\e2e\football.spec.ts:5:3 › football dashboard is responsive at 1440px (mocked HTTP) (531ms)
+
+  11 passed (7.0s)

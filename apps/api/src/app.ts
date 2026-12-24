@@ -1,4 +1,5 @@
 import express from "express";
+import { installWebRoutes } from "./web-hosting.js";
 import { createFootballRouter } from "./routes/football.js";
 import type { FootballStore } from "./football.js";
 import { createEndorsementRouter } from "./routes/endorsements.js";
@@ -111,7 +112,10 @@ async function authenticate(
   }
 }
 
-export function createApp(deps: RuntimeDependencies) {
+export function createApp(
+  deps: RuntimeDependencies,
+  options: { webRoot?: string } = {}
+) {
   const app = express();
 
   async function broadcastPost(post: PostRecord) {
@@ -236,6 +240,10 @@ export function createApp(deps: RuntimeDependencies) {
     const posts = await deps.posts.list();
     res.json(posts);
   });
+
+  if (options.webRoot !== undefined) {
+    installWebRoutes(app, options.webRoot);
+  }
 
   app.use((_req, res) => {
     res.status(404).json({

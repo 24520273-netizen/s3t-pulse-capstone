@@ -33,8 +33,8 @@ dist/assets/realtime-GA6ml3p2.js     61.96 kB │ gzip: 18.73 kB
 dist/assets/validation-Bo_MkB0G.js   99.42 kB │ gzip: 28.20 kB
 dist/assets/firebase-uA7Hx666.js    180.75 kB │ gzip: 37.41 kB
 dist/assets/react-itmD8P0-.js       222.29 kB │ gzip: 68.99 kB
-dist/assets/index-BsYGWpGU.js       273.61 kB │ gzip: 92.30 kB
-✓ built in 3.12s
+dist/assets/index-CTMLTdhK.js       273.64 kB │ gzip: 92.31 kB
+✓ built in 3.26s
 
 > @s3t-pulse/mcp-audit@1.0.0 build
 > tsc -p tsconfig.build.json

@@ -23,7 +23,7 @@ const schema = new mongoose.Schema<ReelDocument>({
   syncOffsetMs: { type: Number, required: true },
   sourceType: {
     type: String,
-    enum: ["synthetic"],
+    enum: ["synthetic", "self-recorded"],
     required: true
   },
   sourceUrl: { type: String, required: true },

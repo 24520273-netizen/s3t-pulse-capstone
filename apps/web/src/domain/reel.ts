@@ -17,7 +17,7 @@ export const reelSchema = z.strictObject({
   fps: z.number().finite().nonnegative(),
   verticalRecoilDeg: z.number().finite(),
   syncOffsetMs: z.number().finite(),
-  sourceType: z.literal("synthetic"),
+  sourceType: z.enum(["synthetic", "self-recorded"]),
   sourceUrl: httpsUrl,
   sourceNote: text,
   endorsements: z.number().int().nonnegative()

@@ -3,6 +3,9 @@ import { fileURLToPath } from "node:url";
 import { connectDatabase, disconnectDatabase } from "./db.js";
 import { ReelModel, createMongoReelStore } from "./reels.js";
 import { demoReels } from "./data/reels.js";
+import { handcamReel } from "./data/handcam.js";
+
+const seedReels = [...demoReels, handcamReel];
 
 dotenv.config({
   path: fileURLToPath(new URL("../.env", import.meta.url))
@@ -16,7 +19,7 @@ async function main() {
     await connectDatabase(uri);
     await ReelModel.init();
 
-    for (const reel of demoReels) {
+    for (const reel of seedReels) {
       await ReelModel.updateOne(
         { _id: reel._id },
         { $setOnInsert: reel },
@@ -26,14 +29,14 @@ async function main() {
 
     const stored = await createMongoReelStore().list();
 
-    if (!demoReels.every(demo =>
+    if (!seedReels.every(demo =>
       stored.some(reel => reel._id === demo._id)
     )) {
       throw new Error("Seed verification failed");
     }
 
     console.info(
-      `Verified ${demoReels.length} demo reels in the capstone database.`
+      `Verified ${seedReels.length} demo reels in the capstone database.`
     );
   } finally {
     await disconnectDatabase();

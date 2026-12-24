@@ -44,3 +44,12 @@
 - Preserve completed functionality and workspace boundaries.
 - No deployment or Git push in this continuation.
 - SDK tests and local transport checks do not establish live Sentry verification.
+
+## Step 16 continuation
+- Current user scope is guided preparation and deployment of live staging.
+- This supersedes the previous continuation's deployment restriction.
+- Follow docs/STEP16_DEPLOY_CONTRACT.md.
+- Preserve existing functionality, authentication and workspace boundaries.
+- Remote setup and deployment are guided through user-executed steps.
+- Keep final screenshot/report collection deferred.
+- Record the retained device video separately from the incomplete handcam requirement.

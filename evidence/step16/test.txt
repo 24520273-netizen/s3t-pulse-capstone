@@ -1,0 +1,116 @@
+
+> s3t-pulse-capstone@1.0.0 test
+> npm run build:football && npm run build --workspace @s3t-pulse/mcp-audit && vitest run
+
+
+> s3t-pulse-capstone@1.0.0 build:football
+> npm run build --workspace @s3t-pulse/football
+
+
+> @s3t-pulse/football@1.0.0 build
+> tsc -p tsconfig.json
+
+
+> @s3t-pulse/mcp-audit@1.0.0 build
+> tsc -p tsconfig.build.json
+
+
+ RUN  v5.1.2 C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT TRIỂN WEB/Lab6_HW/s3t-pulse-capstone
+
+ ✓ packages/mcp-audit/qa/tests/playwright-mcp.test.ts (2 tests) 2748ms
+   ✓ Real Playwright MCP integration (2)
+     ✓ retrieves accessibility snapshots before and after repair 2745ms
+ ✓ packages/mcp-audit/server/tests/route-audit.test.ts (14 tests) 4871ms
+   ✓ Homework 2 - WCAG Route Audit (10)
+     ✓ detects real accessibility violations 924ms
+     ✓ reports zero violations for the repaired fixture 479ms
+     ✓ blocks redirects outside the configured origin 475ms
+   ✓ Route Audit Security and Accuracy (4)
+     ✓ blocks external subresource requests 521ms
+     ✓ detects an unlabeled password input 1858ms
+     ✓ accepts accessible names and decorative images 488ms
+ ✓ packages/mcp-audit/qa/tests/self-healing.test.ts (2 tests) 9436ms
+   ✓ Self-healing QA workflow (2)
+     ✓ respects the user decision: approve 4264ms
+     ✓ respects the user decision: deny 5171ms
+ ✓ packages/mcp-audit/server/tests/stdio.test.ts (3 tests) 814ms
+   ✓ MCP Stdio Transport Security (3)
+     ✓ serves protocol 2026-07-28 over real stdio 404ms
+ ✓ apps/web/tests/appeal-form.test.tsx (3 tests) 2118ms
+   ✓ Appeal form interface (3)
+     ✓ submits validated values and announces a receipt 979ms
+     ✓ shows a safe failure and lets the user retry 1073ms
+ ✓ apps/web/tests/optimistic.test.tsx (7 tests) 818ms
+ ✓ packages/mcp-audit/server/tests/mcp.test.ts (38 tests) 500ms
+ ✓ packages/mcp-audit/agent/tests/integration.test.ts (5 tests) 239ms
+ ✓ apps/web/tests/use-dossier.test.tsx (7 tests) 474ms
+ ✓ apps/web/tests/theme-toggle.test.tsx (4 tests) 291ms
+ ✓ apps/api/tests/cloudinary-api.test.ts (29 tests) 251ms
+ ✓ apps/web/tests/dossier-page.test.tsx (5 tests) 300ms
+ ✓ apps/web/tests/upload-progress.test.tsx (1 test) 250ms
+ ✓ apps/web/tests/feed.test.tsx (5 tests) 230ms
+ ✓ apps/web/tests/application-shell.test.tsx (6 tests) 210ms
+ ✓ apps/web/tests/endorse-button.test.tsx (2 tests) 222ms
+ ✓ apps/web/tests/realtime.test.tsx (4 tests) 203ms
+ ✓ apps/web/tests/reel-playback.test.tsx (2 tests) 216ms
+ ✓ apps/web/tests/stories.test.tsx (3 tests) 210ms
+ ✓ apps/web/tests/capstone-routing.test.tsx (6 tests) 152ms
+ ✓ packages/mcp-audit/server/tests/http.test.ts (5 tests) 155ms
+ ✓ apps/web/tests/app-context.test.tsx (5 tests) 128ms
+ ✓ apps/web/tests/football-dashboard.test.tsx (2 tests) 86ms
+ ✓ packages/mcp-audit/agent/tests/qa-agent.test.ts (7 tests) 123ms
+ ✓ apps/api/tests/appeals.test.ts (11 tests) 133ms
+ ✓ apps/api/tests/endorsements.test.ts (6 tests) 107ms
+ ✓ apps/web/tests/realtime-lifecycle.test.tsx (3 tests) 97ms
+ ✓ apps/api/tests/realtime.test.ts (3 tests) 96ms
+ ✓ apps/api/tests/football-mutations.test.ts (4 tests) 97ms
+ ✓ apps/api/tests/production-web.test.ts (17 tests) 200ms
+ ✓ apps/api/tests/dossiers.test.ts (6 tests) 88ms
+ ✓ packages/mcp-audit/agent/tests/approval.test.ts (12 tests) 82ms
+ ✓ packages/mcp-audit/agent/tests/a11y-approval.test.ts (10 tests) 82ms
+ ✓ packages/mcp-audit/qa/tests/demo.test.ts (6 tests) 79ms
+ ✓ packages/mcp-audit/server/tests/secret-scanner.test.ts (7 tests) 71ms
+ ✓ apps/web/tests/cloudinary-upload.test.ts (11 tests) 54ms
+ ✓ apps/web/tests/webmcp.test.ts (23 tests) 65ms
+ ✓ apps/api/tests/handcam-reel.test.ts (2 tests) 69ms
+ ✓ apps/web/tests/dossiers-api.test.ts (9 tests) 55ms
+ ✓ apps/web/tests/upload.test.ts (5 tests) 49ms
+ ✓ apps/web/tests/appeals-api.test.ts (5 tests) 57ms
+ ✓ apps/api/tests/football.test.ts (1 test) 45ms
+ ✓ apps/web/tests/appeal-context.test.tsx (6 tests) 52ms
+ ✓ apps/web/tests/football-api.test.ts (2 tests) 39ms
+ ✓ apps/web/tests/reels.test.ts (5 tests) 48ms
+ ✓ apps/api/tests/cloudinary-provider.test.ts (10 tests) 42ms
+ ✓ apps/api/tests/reels.test.ts (1 test) 49ms
+ ✓ packages/football/tests/state/dashboard.test.ts (21 tests) 23ms
+ ✓ apps/api/tests/storage.test.ts (2 tests) 22ms
+ ✓ apps/api/tests/cloudinary.test.ts (2 tests) 24ms
+ ✓ packages/mcp-audit/server/tests/workspace.test.ts (8 tests) 21ms
+ ✓ packages/football/tests/domain/standings.test.ts (21 tests) 15ms
+ ✓ apps/web/tests/appeal-lifecycle.test.tsx (2 tests) 40ms
+ ✓ apps/api/tests/mongo-policy.test.ts (18 tests) 14ms
+ ✓ packages/football/tests/domain/streak.test.ts (22 tests) 18ms
+ ✓ apps/web/tests/appeal-validation.test.ts (12 tests) 13ms
+ ✓ apps/api/tests/mongo-policy.step15.test.ts (8 tests) 11ms
+ ✓ apps/api/tests/architecture.test.ts (6 tests) 12ms
+ ✓ packages/mcp-audit/qa/tests/live-diagnostics.test.ts (10 tests) 8ms
+ ✓ packages/mcp-audit/agent/tests/hw2-step-limit.test.ts (4 tests) 9ms
+ ✓ packages/mcp-audit/agent/tests/loop.test.ts (7 tests) 9ms
+ ✓ apps/web/tests/sentry.test.ts (6 tests) 9ms
+ ✓ apps/api/tests/post.test.ts (3 tests) 13ms
+ ✓ apps/api/tests/pusher-sdk.test.ts (3 tests) 9ms
+ ✓ apps/api/tests/db-isolation.test.ts (2 tests) 6ms
+ ✓ apps/web/tests/app-reducer.test.ts (6 tests) 7ms
+ ✓ apps/web/tests/telemetry.test.ts (2 tests) 5ms
+ ✓ apps/web/tests/pusher-sdk.test.ts (2 tests) 6ms
+
+ Test Files  68 passed (68)
+      Tests  499 passed (499)
+   Start at  18:35:06
+   Duration  42.58s (tests 38%, environment 31%, import 29%, transform 1%, worker 1%)
+
+    Isolate  68 workers spawned · ~506ms startup each (spawn + environment, per file)
+             at least ~16.69s faster with isolate: false — reuses workers across files instead of one per file
+
+stderr | apps/api/tests/realtime.test.ts > Homework 1 - Backend Realtime > preserves successful publication if realtime delivery fails
+Realtime post delivery failed

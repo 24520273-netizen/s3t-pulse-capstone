@@ -13,16 +13,16 @@
 
 Running 11 tests using 6 workers
 
-  ✓   5 [chromium] › tests\e2e\webmcp.spec.ts:3:1 › browser tools register, read HTTP data, reject then confirm a local draft (injected WebMCP runtime) (1.1s)
-  ✓   1 [chromium] › tests\e2e\endorsement.spec.ts:4:1 › authenticated endorsement updates count once (mocked HTTP) (1.2s)
-  ✓   3 [chromium] › tests\e2e\dossier.spec.ts:2:1 › dossier route submits an authenticated demonstration appeal (mocked HTTP) (1.2s)
-  ✓   6 [chromium] › tests\e2e\football.spec.ts:5:3 › football dashboard is responsive at 320px (mocked HTTP) (949ms)
-  ✓   2 [chromium] › tests\e2e\exercise1.spec.ts:3:1 › Cloudinary signed direct upload and post creation (1.3s)
-  ✓   4 [chromium] › tests\e2e\reels.spec.ts:5:3 › reels filters and playback work at 320px (mocked) (1.4s)
-  ✓   7 [chromium] › tests\e2e\webmcp.spec.ts:42:1 › llms discovery is served and manual navigation works without a compatible runtime (442ms)
-  ✓   8 [chromium] › tests\e2e\football.spec.ts:5:3 › football dashboard is responsive at 390px (mocked HTTP) (532ms)
-  ✓   9 [chromium] › tests\e2e\reels.spec.ts:5:3 › reels filters and playback work at 1440px (mocked) (732ms)
-  ✓  10 [chromium] › tests\e2e\football.spec.ts:5:3 › football dashboard is responsive at 768px (mocked HTTP) (511ms)
-  ✓  11 [chromium] › tests\e2e\football.spec.ts:5:3 › football dashboard is responsive at 1440px (mocked HTTP) (564ms)
+  ✓   4 [chromium] › tests\e2e\endorsement.spec.ts:4:1 › authenticated endorsement updates count once (mocked HTTP) (1.3s)
+  ✓   2 [chromium] › tests\e2e\webmcp.spec.ts:3:1 › browser tools register, read HTTP data, reject then confirm a local draft (injected WebMCP runtime) (1.3s)
+  ✓   6 [chromium] › tests\e2e\football.spec.ts:5:3 › football dashboard is responsive at 320px (mocked HTTP) (1.1s)
+  ✓   3 [chromium] › tests\e2e\exercise1.spec.ts:3:1 › Cloudinary signed direct upload and post creation (1.4s)
+  ✓   1 [chromium] › tests\e2e\dossier.spec.ts:2:1 › dossier route submits an authenticated demonstration appeal (mocked HTTP) (1.4s)
+  ✓   5 [chromium] › tests\e2e\reels.spec.ts:5:3 › reels filters and playback work at 320px (mocked) (1.5s)
+  ✓   7 [chromium] › tests\e2e\webmcp.spec.ts:42:1 › llms discovery is served and manual navigation works without a compatible runtime (466ms)
+  ✓   8 [chromium] › tests\e2e\football.spec.ts:5:3 › football dashboard is responsive at 390px (mocked HTTP) (554ms)
+  ✓   9 [chromium] › tests\e2e\reels.spec.ts:5:3 › reels filters and playback work at 1440px (mocked) (782ms)
+  ✓  10 [chromium] › tests\e2e\football.spec.ts:5:3 › football dashboard is responsive at 768px (mocked HTTP) (536ms)
+  ✓  11 [chromium] › tests\e2e\football.spec.ts:5:3 › football dashboard is responsive at 1440px (mocked HTTP) (543ms)
 
-  11 passed (6.2s)
+  11 passed (6.5s)

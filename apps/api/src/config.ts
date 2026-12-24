@@ -4,6 +4,13 @@ import { z } from "zod";
 import { isSupportedMongoConnection } from "./mongo-policy.js";
 
 const common = z.object({
+  HOST: z.enum(["127.0.0.1", "0.0.0.0"])
+    .default("127.0.0.1"),
+
+  SERVE_WEB: z.enum(["true", "false"])
+    .default("false")
+    .transform(value => value === "true"),
+
   PORT: z.coerce.number()
     .int()
     .min(1)
