@@ -1,3 +1,5 @@
+import { sentryEnabled } from "./instrument";
+import { wrapReactRouterRouting } from "@sentry/react";
 import type { ReactNode } from "react";
 import {
   Link,
@@ -10,6 +12,10 @@ import { ApplicationShell } from "./layouts/ApplicationShell";
 import { DossierPage } from "./pages/DossierPage";
 import { ReelsPage } from "./pages/ReelsPage";
 import { FootballPage } from "./pages/FootballPage";
+
+const MonitoredRoutes = sentryEnabled
+  ? wrapReactRouterRouting(Routes)
+  : Routes;
 
 function NotFoundPage() {
   return (
@@ -28,7 +34,7 @@ export function CapstoneRoutes({
   submitAppeal?: AppealSubmitter;
 }) {
   return (
-    <Routes>
+    <MonitoredRoutes>
       <Route element={<ApplicationShell />}>
         <Route index element={<Navigate to="/evidence" replace />} />
         <Route path="evidence" element={evidence} />
@@ -40,6 +46,6 @@ export function CapstoneRoutes({
         <Route path="football" element={<FootballPage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>
-    </Routes>
+    </MonitoredRoutes>
   );
 }

@@ -6,7 +6,13 @@ const npm = process.platform === "win32"
 
 export default defineConfig({
   testDir: "./tests/e2e",
-  reporter: "list",
+  reporter: [
+    ["list"],
+    ["html", { open: "never" }]
+  ],
+  forbidOnly: Boolean(process.env.CI),
+  workers: process.env.CI ? 1 : undefined,
+  globalTimeout: 600000,
   use: {
     baseURL: "http://127.0.0.1:5173",
     trace: "retain-on-failure"
@@ -22,6 +28,7 @@ export default defineConfig({
     url: "http://127.0.0.1:5173",
     env: {
       VITE_AUTH_MODE: "mock",
+      VITE_SENTRY_DSN: "",
       VITE_PUSHER_KEY: " ",
       VITE_PUSHER_CLUSTER: " "
     },

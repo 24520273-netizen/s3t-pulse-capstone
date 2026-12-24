@@ -51,3 +51,11 @@ combined read-only probe on the same real local capstone. See
 [Step 14 verification](docs/STEP14_VERIFICATION.md) and
 [continuation handoff](docs/CONTINUATION_HANDOFF.md) for evidence and limitations.
 Never place Gemini keys or real .env files in Git.
+
+## Step 15 status
+
+- Progress and limitations: [Step 15 status](docs/STEP15_STATUS.md).
+- Dependency review: [Security review](docs/STEP15_SECURITY_REVIEW.md).
+- Local verification: `npm.cmd run verify:quality -- 15`.
+- GitHub Actions verification is pending the first remote run.
+- Final screenshots and exported reports will be collected later.

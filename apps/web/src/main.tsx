@@ -1,3 +1,5 @@
+import { sentryEnabled } from "./instrument";
+import { reactErrorHandler } from "@sentry/react";
 import type { SubscribeToPosts } from "./realtime";
 import { deferEffectResource } from "./hooks/deferEffectResource";
 import { ClientAuthProvider } from "./context/ClientAuthContext";
@@ -30,7 +32,11 @@ const subscribeToPosts: SubscribeToPosts | undefined =
 
 const root = document.getElementById("root");
 if (!root) throw new Error("Root element not found");
-createRoot(root).render(
+createRoot(root, sentryEnabled ? {
+  onUncaughtError: reactErrorHandler(),
+  onCaughtError: reactErrorHandler(),
+  onRecoverableError: reactErrorHandler()
+} : undefined).render(
   <StrictMode>
     <AppProvider>
       <ClientAuthProvider auth={auth}>

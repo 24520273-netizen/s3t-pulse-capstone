@@ -1,0 +1,3 @@
+
+> s3t-pulse-capstone@1.0.0 lint
+> eslint .

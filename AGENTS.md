@@ -36,3 +36,11 @@
 - Distinguish mocked tests from live integration.
 - Record real failures, corrections and remaining risks.
 - Use portable package scripts for cross-platform CI.
+
+## Step 15 continuation
+- The previous continuation scope applied to completed Steps 12-14.
+- The user now authorizes guided Step 15: Sentry, Lighthouse and CI.
+- Continue Contract -> RED -> GREEN -> Refactor.
+- Preserve completed functionality and workspace boundaries.
+- No deployment or Git push in this continuation.
+- SDK tests and local transport checks do not establish live Sentry verification.

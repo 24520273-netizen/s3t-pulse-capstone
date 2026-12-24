@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { stripVTControlCharacters } from "node:util";
 
 const step = process.argv[2];
-if (!["12", "13", "14"].includes(step)) throw new Error("Expected step 12, 13 or 14");
+if (!["12", "13", "14", "15"].includes(step)) throw new Error("Expected step 12, 13, 14 or 15");
 if (!process.env.npm_execpath) throw new Error("Run using npm run verify:quality -- <step>");
 const root = `evidence/step${step}`;
 mkdirSync(root, { recursive: true });
