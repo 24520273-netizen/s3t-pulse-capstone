@@ -1,6 +1,7 @@
 import dotenv from "dotenv";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
+import { isSupportedMongoConnection } from "./mongo-policy.js";
 
 const common = z.object({
   PORT: z.coerce.number()
@@ -10,7 +11,7 @@ const common = z.object({
     .default(3001),
 
   MONGODB_URI: z.string()
-    .regex(/^mongodb(\+srv)?:\/\//),
+    .refine(isSupportedMongoConnection),
 
   FIREBASE_PROJECT_ID: z.string().min(1),
 
@@ -45,4 +46,3 @@ export function loadConfig() {
 
   return result.data;
 }
-

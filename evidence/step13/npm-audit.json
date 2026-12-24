@@ -1,0 +1,108 @@
+{
+  "auditReportVersion": 2,
+  "vulnerabilities": {
+    "mongodb": {
+      "name": "mongodb",
+      "severity": "critical",
+      "isDirect": false,
+      "via": [
+        {
+          "source": 1252398,
+          "name": "mongodb",
+          "dependency": "mongodb",
+          "title": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+          "url": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c",
+          "severity": "critical",
+          "cwe": [
+            "CWE-180"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": ">=3.3.3 <7.8.0"
+        },
+        {
+          "source": 1252400,
+          "name": "mongodb",
+          "dependency": "mongodb",
+          "title": "MongoDB Node.js driver timeout can expose other users’ database replies",
+          "url": "https://github.com/advisories/GHSA-77w5-j825-v4qm",
+          "severity": "high",
+          "cwe": [
+            "CWE-226"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": ">=6.11.0 <6.22.0"
+        },
+        {
+          "source": 1252655,
+          "name": "mongodb",
+          "dependency": "mongodb",
+          "title": "MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
+          "url": "https://github.com/advisories/GHSA-c5cf-gf4q-92vj",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-923"
+          ],
+          "cvss": {
+            "score": 6.5,
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N"
+          },
+          "range": ">=6.7.0 <7.9.0"
+        }
+      ],
+      "effects": [
+        "mongoose"
+      ],
+      "range": "3.3.3 - 7.9.0-dev.20261119.sha.37e6a04c",
+      "nodes": [
+        "node_modules/mongoose/node_modules/mongodb"
+      ],
+      "fixAvailable": {
+        "name": "mongoose",
+        "version": "9.13.6",
+        "isSemVerMajor": true
+      }
+    },
+    "mongoose": {
+      "name": "mongoose",
+      "severity": "critical",
+      "isDirect": true,
+      "via": [
+        "mongodb"
+      ],
+      "effects": [],
+      "range": "0.0.3 - 0.0.6 || 5.7.6 - 9.11.4",
+      "nodes": [
+        "node_modules/mongoose"
+      ],
+      "fixAvailable": {
+        "name": "mongoose",
+        "version": "9.13.6",
+        "isSemVerMajor": true
+      }
+    }
+  },
+  "metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 2,
+      "total": 2
+    },
+    "dependencies": {
+      "prod": 341,
+      "dev": 320,
+      "optional": 111,
+      "peer": 0,
+      "peerOptional": 0,
+      "total": 692
+    }
+  }
+}

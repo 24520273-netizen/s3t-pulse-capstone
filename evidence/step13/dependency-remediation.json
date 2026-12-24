@@ -1,0 +1,12 @@
+{
+  "recordedAt": "2026-12-24T06:55:04.277Z",
+  "mongoose": "8.24.15",
+  "mongodb": "6.22.0",
+  "existingPackageVersionChanges": [
+    {
+      "path": "node_modules/mongoose/node_modules/mongodb",
+      "before": "6.20.0",
+      "after": "6.22.0"
+    }
+  ]
+}

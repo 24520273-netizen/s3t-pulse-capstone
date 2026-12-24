@@ -1,0 +1,210 @@
+
+ RUN  v5.1.2 C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT TRIỂN WEB/Lab6_HW/s3t-pulse-capstone
+
+ ❯ packages/mcp-audit/server/tests/mcp.test.ts (0 test)
+ ❯ packages/mcp-audit/agent/tests/qa-agent.test.ts (0 test)
+ ❯ packages/mcp-audit/agent/tests/a11y-approval.test.ts (0 test)
+ ❯ packages/mcp-audit/agent/tests/approval.test.ts (0 test)
+ ❯ packages/mcp-audit/server/tests/stdio.test.ts (0 test)
+ ❯ packages/mcp-audit/agent/tests/integration.test.ts (0 test)
+ ❯ packages/mcp-audit/agent/tests/loop.test.ts (0 test)
+ ❯ packages/mcp-audit/server/tests/secret-scanner.test.ts (0 test)
+ ❯ packages/mcp-audit/qa/tests/self-healing.test.ts (0 test)
+ ❯ packages/mcp-audit/server/tests/route-audit.test.ts (0 test)
+ ❯ packages/mcp-audit/qa/tests/demo.test.ts (0 test)
+ ❯ packages/mcp-audit/server/tests/http.test.ts (0 test)
+ ❯ packages/mcp-audit/agent/tests/hw2-step-limit.test.ts (0 test)
+ ❯ packages/mcp-audit/qa/tests/playwright-mcp.test.ts (0 test)
+npm.cmd :
+At line:2 char:1
++ npm.cmd exec -- vitest run packages/mcp-audit *> evidence\step13\red. ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 14 ⎯⎯⎯⎯⎯⎯
+
+ FAIL  packages/mcp-audit/qa/tests/demo.test.ts [ packages/mcp-audit/qa/tests/demo.test.ts ]
+Error: Cannot find module '../src/demo-server.js' imported from C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT
+TRIỂN WEB/Lab6_HW/s3t-pulse-capstone/packages/mcp-audit/qa/tests/demo.test.ts
+ ❯ packages/mcp-audit/qa/tests/demo.test.ts:11:1
+      9| import { resolve } from "node:path";
+     10|
+     11| import {
+       | ^
+     12|   startDemoServer
+     13| } from "../src/demo-server.js";
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/14]⎯
+
+ FAIL  packages/mcp-audit/qa/tests/playwright-mcp.test.ts [ packages/mcp-audit/qa/tests/playwright-mcp.test.ts ]
+Error: Cannot find module '../src/demo-server.js' imported from C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT
+TRIỂN WEB/Lab6_HW/s3t-pulse-capstone/packages/mcp-audit/qa/tests/playwright-mcp.test.ts
+ ❯ packages/mcp-audit/qa/tests/playwright-mcp.test.ts:7:1
+      5| import type { AddressInfo } from "node:net";
+      6|
+      7| import { startDemoServer } from "../src/demo-server.js";
+       | ^
+      8|
+      9| import {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/14]⎯
+
+ FAIL  packages/mcp-audit/qa/tests/self-healing.test.ts [ packages/mcp-audit/qa/tests/self-healing.test.ts ]
+Error: Cannot find module '../src/demo-server.js' imported from C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT
+TRIỂN WEB/Lab6_HW/s3t-pulse-capstone/packages/mcp-audit/qa/tests/self-healing.test.ts
+ ❯ packages/mcp-audit/qa/tests/self-healing.test.ts:10:1
+      8| import type { AddressInfo } from "node:net";
+      9|
+     10| import {
+       | ^
+     11|   startDemoServer
+     12| } from "../src/demo-server.js";
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/14]⎯
+
+ FAIL  packages/mcp-audit/server/tests/http.test.ts [ packages/mcp-audit/server/tests/http.test.ts ]
+Error: Cannot find package '@modelcontextprotocol/client' imported from C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam
+3/PHÁT TRIỂN WEB/Lab6_HW/s3t-pulse-capstone/packages/mcp-audit/server/tests/http.test.ts
+ ❯ packages/mcp-audit/server/tests/http.test.ts:13:1
+     11| import { resolve } from "node:path";
+     12|
+     13| import {
+       | ^
+     14|   Client,
+     15|   StreamableHTTPClientTransport
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/14]⎯
+
+ FAIL  packages/mcp-audit/server/tests/mcp.test.ts [ packages/mcp-audit/server/tests/mcp.test.ts ]
+Error: Cannot find module '../src/tools/source-access.js' imported from C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam
+3/PHÁT TRIỂN WEB/Lab6_HW/s3t-pulse-capstone/packages/mcp-audit/server/tests/mcp.test.ts
+ ❯ packages/mcp-audit/server/tests/mcp.test.ts:1:2
+      1| ﻿import {
+       |  ^
+      2|   readApprovedSource,
+      3|   listApprovedFiles
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/14]⎯
+
+ FAIL  packages/mcp-audit/server/tests/route-audit.test.ts [ packages/mcp-audit/server/tests/route-audit.test.ts ]
+Error: Cannot find package '@modelcontextprotocol/client' imported from C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam
+3/PHÁT TRIỂN WEB/Lab6_HW/s3t-pulse-capstone/packages/mcp-audit/server/tests/route-audit.test.ts
+ ❯ packages/mcp-audit/server/tests/route-audit.test.ts:17:1
+     15| import { join } from "node:path";
+     16|
+     17| import {
+       | ^
+     18|   Client,
+     19|   StreamableHTTPClientTransport
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/14]⎯
+
+ FAIL  packages/mcp-audit/server/tests/secret-scanner.test.ts [ packages/mcp-audit/server/tests/secret-scanner.test.ts
+]
+Error: Cannot find module '../src/tools/secret-scanner.js' imported from C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam
+3/PHÁT TRIỂN WEB/Lab6_HW/s3t-pulse-capstone/packages/mcp-audit/server/tests/secret-scanner.test.ts
+ ❯ packages/mcp-audit/server/tests/secret-scanner.test.ts:18:1
+     16| import { tmpdir } from "node:os";
+     17| import { join } from "node:path";
+     18| import { scanSecrets } from "../src/tools/secret-scanner.js";
+       | ^
+     19|
+     20| let root: string;
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/14]⎯
+
+ FAIL  packages/mcp-audit/server/tests/stdio.test.ts [ packages/mcp-audit/server/tests/stdio.test.ts ]
+Error: Cannot find package '@modelcontextprotocol/client' imported from C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam
+3/PHÁT TRIỂN WEB/Lab6_HW/s3t-pulse-capstone/packages/mcp-audit/server/tests/stdio.test.ts
+ ❯ packages/mcp-audit/server/tests/stdio.test.ts:6:1
+      4| import { resolve } from "node:path";
+      5|
+      6| import { Client } from "@modelcontextprotocol/client";
+       | ^
+      7|
+      8| import {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/14]⎯
+
+ FAIL  packages/mcp-audit/agent/tests/a11y-approval.test.ts [ packages/mcp-audit/agent/tests/a11y-approval.test.ts ]
+Error: Cannot find module '../src/approval.js' imported from C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT TRIỂN
+WEB/Lab6_HW/s3t-pulse-capstone/packages/mcp-audit/agent/tests/a11y-approval.test.ts
+ ❯ packages/mcp-audit/agent/tests/a11y-approval.test.ts:19:1
+     17| import { join } from "node:path";
+     18|
+     19| import {
+       | ^
+     20|   createA11yApprovalGate
+     21| } from "../src/approval.js";
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/14]⎯
+
+ FAIL  packages/mcp-audit/agent/tests/approval.test.ts [ packages/mcp-audit/agent/tests/approval.test.ts ]
+Error: Cannot find module '../src/approval.js' imported from C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT TRIỂN
+WEB/Lab6_HW/s3t-pulse-capstone/packages/mcp-audit/agent/tests/approval.test.ts
+ ❯ packages/mcp-audit/agent/tests/approval.test.ts:13:1
+     11| import { join } from "node:path";
+     12|
+     13| import {
+       | ^
+     14|   createApprovalGate,
+     15|   type ApprovalGate
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/14]⎯
+
+ FAIL  packages/mcp-audit/agent/tests/hw2-step-limit.test.ts [ packages/mcp-audit/agent/tests/hw2-step-limit.test.ts ]
+Error: Cannot find module '../src/loop.js' imported from C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT TRIỂN
+WEB/Lab6_HW/s3t-pulse-capstone/packages/mcp-audit/agent/tests/hw2-step-limit.test.ts
+ ❯ packages/mcp-audit/agent/tests/hw2-step-limit.test.ts:3:1
+      1| ﻿import { describe, it, expect, vi } from "vitest";
+      2|
+      3| import {
+       | ^
+      4|   MAX_STEPS,
+      5|   createAgentSession
+
+ Test Files  14 failed (14)
+      Tests  no tests
+   Start at  12:52:28
+   Duration  498ms (worker 97%, environment 3%)
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/14]⎯
+
+ FAIL  packages/mcp-audit/agent/tests/integration.test.ts [ packages/mcp-audit/agent/tests/integration.test.ts ]
+Error: Cannot find module '../src/mcp-client.js' imported from C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT TRIỂN
+WEB/Lab6_HW/s3t-pulse-capstone/packages/mcp-audit/agent/tests/integration.test.ts
+ ❯ packages/mcp-audit/agent/tests/integration.test.ts:13:1
+     11| import { join } from "node:path";
+     12|
+     13| import {
+       | ^
+     14|   connectDeveloperMcp
+     15| } from "../src/mcp-client.js";
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/14]⎯
+
+ FAIL  packages/mcp-audit/agent/tests/loop.test.ts [ packages/mcp-audit/agent/tests/loop.test.ts ]
+Error: Cannot find module '../src/loop.js' imported from C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT TRIỂN
+WEB/Lab6_HW/s3t-pulse-capstone/packages/mcp-audit/agent/tests/loop.test.ts
+ ❯ packages/mcp-audit/agent/tests/loop.test.ts:3:1
+      1| ﻿import { describe, it, expect, vi } from "vitest";
+      2|
+      3| import {
+       | ^
+      4|   createAgentSession,
+      5|   type StepOutcome
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[13/14]⎯
+
+ FAIL  packages/mcp-audit/agent/tests/qa-agent.test.ts [ packages/mcp-audit/agent/tests/qa-agent.test.ts ]
+Error: Cannot find module '../../server/src/tools/a11y-patch.js' imported from C:/Users/Admin/OneDrive/Tài
+liệu/HK1-Nam 3/PHÁT TRIỂN WEB/Lab6_HW/s3t-pulse-capstone/packages/mcp-audit/agent/tests/qa-agent.test.ts
+ ❯ packages/mcp-audit/agent/tests/qa-agent.test.ts:1:2
+      1| ﻿import {
+       |  ^
+      2|   createAccessibilityProposal
+      3| } from "../../server/src/tools/a11y-patch.js";
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[14/14]⎯

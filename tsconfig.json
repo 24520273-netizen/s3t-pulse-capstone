@@ -21,6 +21,7 @@
     ]
   },
   "include": [
+    "packages/mcp-audit/**/*.ts",
     "apps/web/src",
     "apps/web/tests",
     "apps/api/src",

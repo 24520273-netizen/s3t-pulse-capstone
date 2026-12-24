@@ -14,16 +14,21 @@
   "scripts": {
     "verify:quality": "node scripts/verify-quality.mjs",
     "lint": "eslint .",
-    "build": "npm run typecheck && npm run build --workspace @s3t-pulse/api && npm run build --workspace @s3t-pulse/web",
+    "build": "npm run typecheck && npm run build --workspace @s3t-pulse/api && npm run build --workspace @s3t-pulse/web && npm run build --workspace @s3t-pulse/mcp-audit",
+    "mcp:stdio": "npm run mcp:stdio --workspace @s3t-pulse/mcp-audit",
+    "mcp:http": "npm run mcp:http --workspace @s3t-pulse/mcp-audit",
     "build:football": "npm run build --workspace @s3t-pulse/football",
     "typecheck": "npm run build:football && tsc --noEmit",
-    "test": "npm run build:football && vitest run",
+    "test": "npm run build:football && npm run build --workspace @s3t-pulse/mcp-audit && vitest run",
     "test:watch": "npm run build:football && vitest",
     "test:e2e": "npm run build:football && playwright test",
     "test:concurrency": "npm run build:football && vitest run --config vitest.mongo.config.ts",
     "dev:web": "npm run build:football && npm run dev --workspace @s3t-pulse/web",
     "dev:api": "npm run build:football && npm run dev --workspace @s3t-pulse/api",
     "test:live-data": "npm run build:football && vitest run --config vitest.step11.config.ts"
+  },
+  "overrides": {
+    "mongoose@8.24.15": { "mongodb": "6.22.0" }
   },
   "devDependencies": {
     "@eslint/js": "9.39.5",

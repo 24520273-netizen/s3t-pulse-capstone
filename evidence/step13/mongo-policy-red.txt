@@ -1,0 +1,86 @@
+
+ RUN  v5.1.2 C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT TRIỂN WEB/Lab6_HW/s3t-pulse-capstone
+
+xxxxxxxxxxxxx····x
+npm.cmd :
+At line:2 char:1
++ npm.cmd exec -- vitest run apps/api/tests/mongo-policy.test.ts --repo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 14 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  apps/api/tests/mongo-policy.test.ts > Mongoose 8 vendor advisory workarounds > rejects unsafe configuration
+before connecting: mongodb+srv://cluster.example/db
+ FAIL  apps/api/tests/mongo-policy.test.ts > Mongoose 8 vendor advisory workarounds > rejects unsafe configuration
+before connecting: mongodb://localhost/db?authMechanism=MONGODB-OIDC
+ FAIL  apps/api/tests/mongo-policy.test.ts > Mongoose 8 vendor advisory workarounds > rejects unsafe configuration
+before connecting: mongodb://localhost/db?AUTHMECHANISM=mongodb-oidc
+ FAIL  apps/api/tests/mongo-policy.test.ts > Mongoose 8 vendor advisory workarounds > rejects unsafe configuration
+before connecting: mongodb://localhost/db?auth%4Dechanism=MONGODB-OIDC
+ FAIL  apps/api/tests/mongo-policy.test.ts > Mongoose 8 vendor advisory workarounds > rejects unsafe configuration
+before connecting: mongodb://localhost/db?authMechanismProperties=ENVIRONMENT:azure
+ FAIL  apps/api/tests/mongo-policy.test.ts > Mongoose 8 vendor advisory workarounds > rejects unsafe configuration
+before connecting: mongodb://localhost/db?AUTHMECHANISMPROPERTIES=ENVIRONMENT:azure
+ FAIL  apps/api/tests/mongo-policy.test.ts > Mongoose 8 vendor advisory workarounds > rejects unsafe configuration
+before connecting: mongodb://localhost/db?timeoutMS=1
+ FAIL  apps/api/tests/mongo-policy.test.ts > Mongoose 8 vendor advisory workarounds > rejects unsafe configuration
+before connecting: mongodb://localhost/db?TimeoutMS=1
+ FAIL  apps/api/tests/mongo-policy.test.ts > Mongoose 8 vendor advisory workarounds > rejects unsafe configuration
+before connecting: mongodb://localhost/db?authMechanism=SCRAM-SHA-256&authMechanism=MONGODB-OIDC
+ FAIL  apps/api/tests/mongo-policy.test.ts > Mongoose 8 vendor advisory workarounds > rejects unsafe configuration
+before connecting: mongodb://localhost/db?authMechanism=MONGODB-AWS
+ FAIL  apps/api/tests/mongo-policy.test.ts > Mongoose 8 vendor advisory workarounds > rejects unsafe configuration
+before connecting: mongodb://localhost/db?authMechanism=%ZZ
+ FAIL  apps/api/tests/mongo-policy.test.ts > Mongoose 8 vendor advisory workarounds > rejects unsafe configuration
+before connecting: mongodb://localhost/db?authMechanism=
+ FAIL  apps/api/tests/mongo-policy.test.ts > Mongoose 8 vendor advisory workarounds > rejects unsafe configuration
+before connecting: not-a-connection
+AssertionError: promise resolved "undefined" instead of rejecting
+
+- Expected:
+Error {
+  "message": "rejected promise",
+}
+
++ Received:
+undefined
+
+ ❯ apps/api/tests/mongo-policy.test.ts:28:38
+     26|     "not-a-connection"
+     27|   ])("rejects unsafe configuration before connecting: %s", async uri =…
+     28|     await expect(connectDatabase(uri)).rejects.toThrow("Unsupported Mo…
+       |                                      ^
+     29|     expect(mongoose.connect).not.toHaveBeenCalled();
+     30|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  apps/api/tests/mongo-policy.test.ts > Mongoose 8 vendor advisory workarounds > does not disclose URI
+credentials in policy errors
+AssertionError: promise resolved "undefined" instead of rejecting
+
+- Expected:
+Error {
+  "message": "rejected promise",
+}
+
++ Received:
+undefined
+
+ ❯ apps/api/tests/mongo-policy.test.ts:43:99
+     41|
+     42|   it("does not disclose URI credentials in policy errors", async () =>…
+     43|     await expect(connectDatabase("mongodb+srv://private-user:private-p…
+       |                                                                                                   ^
+     44|       .rejects.toThrow(/^Unsupported MongoDB connection configuration$…
+     45|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  14 failed | 4 passed (18)
+   Start at  13:48:21
+   Duration  408ms (transform 54%, import 21%, tests 18%, worker 7%)

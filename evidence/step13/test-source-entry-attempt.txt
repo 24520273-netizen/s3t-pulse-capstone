@@ -1,0 +1,42 @@
+
+> s3t-pulse-capstone@1.0.0 test
+> npm run build:football && vitest run
+
+
+> s3t-pulse-capstone@1.0.0 build:football
+> npm run build --workspace @s3t-pulse/football
+
+
+> @s3t-pulse/football@1.0.0 build
+> tsc -p tsconfig.json
+
+
+ RUN  v5.1.2 C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT TRIỂN WEB/Lab6_HW/s3t-pulse-capstone
+
+ ❯ packages/mcp-audit/server/tests/stdio.test.ts (3 tests | 1 failed) 23476ms
+   ❯ MCP Stdio Transport Security (3)
+     × serves protocol 2026-07-28 over real stdio 10009ms
+
+ Test Files  1 failed | 61 passed (62)
+      Tests  1 failed | 437 passed (438)
+   Start at  13:23:57
+   Duration  146.88s (tests 40%, environment 29%, import 28%, transform 3%, worker 1%)
+
+    Isolate  62 workers spawned · ~1.75s startup each (spawn + environment, per file)
+             at least ~52.44s faster with isolate: false — reuses workers across files instead of one per file
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  packages/mcp-audit/server/tests/stdio.test.ts > MCP Stdio Transport Security > serves protocol 2026-07-28 over real stdio
+TestTimeoutError: Test timed out in 10000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ packages/mcp-audit/server/tests/stdio.test.ts:113:3
+    111|   });
+    112|
+    113|   it("serves protocol 2026-07-28 over real stdio", async () => {
+       |   ^
+    114|     const client = new Client(
+    115|       {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯

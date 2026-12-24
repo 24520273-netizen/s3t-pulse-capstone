@@ -1,0 +1,17 @@
+{
+  "recordedAt": "2026-12-24T06:22:01.758Z",
+  "baselineCommit": "6266e1a",
+  "comparison": [
+    {
+      "path": "node_modules/mongoose",
+      "baseline": "8.24.15",
+      "current": "8.24.15"
+    },
+    {
+      "path": "node_modules/mongoose/node_modules/mongodb",
+      "baseline": "6.20.0",
+      "current": "6.20.0"
+    }
+  ],
+  "inherited": true
+}

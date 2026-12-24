@@ -1,0 +1,56 @@
+
+> s3t-pulse-capstone@1.0.0 test
+> npm run build:football && vitest run
+
+
+> s3t-pulse-capstone@1.0.0 build:football
+> npm run build --workspace @s3t-pulse/football
+
+
+> @s3t-pulse/football@1.0.0 build
+> tsc -p tsconfig.json
+
+
+ RUN  v5.1.2 C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT TRIỂN WEB/Lab6_HW/s3t-pulse-capstone
+
+ ❯ packages/mcp-audit/server/tests/stdio.test.ts (3 tests | 2 failed) 24291ms
+   ❯ MCP Stdio Transport Security (3)
+     × sends application startup diagnostics to stderr 8139ms
+     × serves protocol 2026-07-28 over real stdio 10049ms
+
+ Test Files  1 failed | 61 passed (62)
+      Tests  2 failed | 436 passed (438)
+   Start at  13:20:25
+   Duration  66.34s (import 41%, tests 31%, environment 21%, transform 6%, worker 1%)
+
+    Isolate  62 workers spawned · ~4.77s startup each (spawn + environment, per file)
+             at least ~10.79s faster with isolate: false — reuses workers across files instead of one per file
+
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  packages/mcp-audit/server/tests/stdio.test.ts > MCP Stdio Transport Security > sends application startup diagnostics to stderr
+Error: Stdio server did not respond
+ ❯ captureStdio packages/mcp-audit/server/tests/stdio.test.ts:74:11
+     72|
+     73|   if (timedOut) {
+     74|     throw new Error("Stdio server did not respond");
+       |           ^
+     75|   }
+     76|
+ ❯ packages/mcp-audit/server/tests/stdio.test.ts:107:32
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  packages/mcp-audit/server/tests/stdio.test.ts > MCP Stdio Transport Security > serves protocol 2026-07-28 over real stdio
+TestTimeoutError: Test timed out in 10000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ packages/mcp-audit/server/tests/stdio.test.ts:113:3
+    111|   });
+    112|
+    113|   it("serves protocol 2026-07-28 over real stdio", async () => {
+       |   ^
+    114|     const client = new Client(
+    115|       {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯

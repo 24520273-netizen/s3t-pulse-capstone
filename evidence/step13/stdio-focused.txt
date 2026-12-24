@@ -1,0 +1,11 @@
+
+ RUN  v5.1.2 C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT TRIỂN WEB/Lab6_HW/s3t-pulse-capstone
+
+ ✓ packages/mcp-audit/server/tests/stdio.test.ts > MCP Stdio Transport Security > writes only valid JSON-RPC frames to stdout 1178ms
+ ✓ packages/mcp-audit/server/tests/stdio.test.ts > MCP Stdio Transport Security > sends application startup diagnostics to stderr 1072ms
+ ✓ packages/mcp-audit/server/tests/stdio.test.ts > MCP Stdio Transport Security > serves protocol 2026-07-28 over real stdio 2259ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed (3)
+   Start at  13:28:30
+   Duration  6.23s (tests 81%, import 16%, transform 3%)

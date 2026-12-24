@@ -1,0 +1,20 @@
+
+> s3t-pulse-capstone@1.0.0 test:live-data
+> npm run build:football && vitest run --config vitest.step11.config.ts
+
+
+> s3t-pulse-capstone@1.0.0 build:football
+> npm run build --workspace @s3t-pulse/football
+
+
+> @s3t-pulse/football@1.0.0 build
+> tsc -p tsconfig.json
+
+
+ RUN  v5.1.2 C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT TRIỂN WEB/Lab6_HW/s3t-pulse-capstone
+
+
+ Test Files  1 passed (1)
+      Tests  5 passed (5)
+   Start at  13:54:47
+   Duration  6.30s (import 47%, tests 40%, transform 12%, worker 1%)

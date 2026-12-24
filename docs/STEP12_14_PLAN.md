@@ -1,30 +1,25 @@
 # Authorized continuation: Steps 12-14
 
-The original plan lives in a previous ChatGPT conversation. The user confirmed
-the exact order during this continuation; that clarification supersedes the
-initial pasted approximation. Steps 12-14 below are the authorized scope.
+The latest explicit user instruction supersedes the earlier scope clarification.
+The user confirmed this final scope after approving the live fixture patch:
 
 1. Step 12: Browser WebMCP, strict schemas, lifecycle, compatibility fallback,
-   actual application consent before local appeal staging, llms.txt; regression
-   gates, separate native vs injected evidence, then an atomic commit.
-2. Step 13, only after Step 12 gates pass: reuse the Homework2 developer MCP
-   server and security regression tests, configure capstone workspace/origin,
-   verify installed v2 SDK contracts and real stdio discovery/transport, audit
-   an isolated local fixture; integrate bounded ToolLoopAgent, execution-boundary
-   approval, Playwright MCP and isolated self-healing fixture/re-audit. Keep mock
-   model tests separate from live Gemini verification. Stop and report if live
-   Gemini credentials or human approval are needed; never invent them.
-   Record gates and create an atomic Step 13 commit after verification.
-3. Step 14, only after Step 13 gates pass: Sentry, Lighthouse and Accessibility.
-   Reuse Homework3 observability and measure real results; never invent events,
-   Web Vitals or Lighthouse scores. Record evidence and a separate commit.
+   real browser confirmation before local draft staging, and llms.txt. Complete
+   in commit 6266e1a; native and injected evidence are identified separately.
+2. Step 13: Custom Developer MCP server, three strict-schema audit/proposal tools,
+   authorized workspace/origin, secret redaction, safe paths, real stdio/HTTP
+   discovery and transport verification. The user authorized dependency advisory
+   remediation within Mongoose 8; retain raw audit findings and document limits.
+3. Step 14: Dual-Agent Integration, bounded ToolLoopAgent (15 cumulative steps),
+   execution-boundary human approval, Playwright MCP and isolated self-healing QA.
+   Keep deterministic model tests separate from live Gemini and user decisions.
+   Record regression gates/evidence and a separate commit.
 
-Stop at Step 14. Step 15 Testing/Security, Step 16 CI/CD/Deployment and Step 17
-Final Verification/Report/Evidence remain for the user. Regression/security
-checks needed to validate each implemented step are still required.
-No push, deployment, new CI integration, final submission or bonus work.
+Only advance after the current step's required gates pass. Stop after Step 14.
+No new Sentry integration or Dashboard verification, Lighthouse, CI/CD,
+production deployment, final submission or bonus work. These remain for the
+user's later steps (15-17). Never push GitHub without explicit authorization.
 
-The existing Step 11 replica set was restarted from
-`C:/Users/Admin/AppData/Local/S3TPulse/mongo-rs/data`, without reinitialization.
-The hello command verified s3t-rs, writable primary, port 27018 and dedicated
-s3t_pulse_capstone database. The service on port 27017 was preserved.
+The local replica set uses the existing S3TPulse mongo-rs/data directory,
+set s3t-rs, port 27018 and dedicated s3t_pulse_capstone database. Do not reset or
+reinitialize it; preserve the MongoDB service on port 27017.

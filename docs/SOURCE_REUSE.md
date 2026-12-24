@@ -72,3 +72,22 @@ There is no capstone timestamped ban endpoint; the timeline tool says so explici
 The consent/security tests and public/llms.txt documentation patterns were reused.
 The current ToolManager adapter and actual browser modal consent replace the
 old injected-only requestUserInteraction example. Local staging never submits.
+
+## Step 13 server and Step 14 integration migration
+
+Homework2's server tools, source allowlist/link checks, AST/regex scanner,
+Playwright route checks, unified diff generation, stdio and validated loopback
+HTTP transports were reused in packages/mcp-audit/server. Its server/agent
+security regression tests were preserved. The capstone adds its actual workspace
+default, configured audit origin and explicit apps/web/index.html patch target.
+
+Step 14 reuses Homework2's single-use expiring approval gate, ToolLoopAgent stopWhen/cumulative
+15-step controls, schema-validating MCP client and Gemini client factory were
+reused in agent. Playwright MCP inspection, isolated fixture serving and the
+self-healing before/after workflow were reused in qa. Source paths were resolved
+relative to modules/packages rather than assuming Homework2's cwd. Deterministic
+models were moved out of runtime code into tests; live QA has no mock fallback.
+
+Homework2 already carries the Exercise2 implementation and its security tests;
+Exercise2's corresponding transport/agent files were compared as reference.
+No prior repository was modified or dependencies/build outputs copied.

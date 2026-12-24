@@ -1,6 +1,24 @@
 {
-    "name":  "@s3t-pulse/mcp-audit",
-    "version":  "1.0.0",
-    "private":  true,
-    "type":  "module"
+  "name": "@s3t-pulse/mcp-audit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "mcp:stdio": "tsx server/src/transports/stdio.ts",
+    "mcp:http": "tsx server/src/transports/http-entry.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/client": "2.5.0",
+    "@modelcontextprotocol/server": "2.5.0",
+    "@modelcontextprotocol/node": "2.1.2",
+    "@playwright/mcp": "0.0.87",
+    "@ai-sdk/google": "4.0.139",
+    "@google/genai": "3.9.0",
+    "ai": "7.1.5",
+    "dotenv": "16.6.1",
+    "playwright": "1.66.0",
+    "typescript": "5.9.3",
+    "zod": "4.6.7"
+  }
 }

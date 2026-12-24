@@ -1,5 +1,13 @@
 # Agent Development Rules
 
+## Current continuation scope
+- Follow docs/STEP12_14_PLAN.md, confirmed by the user on 2026-12-24.
+- Latest user scope: Step 12 Browser WebMCP; Step 13 Custom Developer MCP; Step 14 Dual-Agent Integration, ToolLoopAgent and self-healing QA.
+- Do not add Sentry, Lighthouse, CI/CD or deployment in this continuation. These remain for the user's later steps.
+- Stop before Steps 15-17. Do not deploy or push.
+- Runtime self-healing must never fall back to a deterministic/mock model.
+- Missing live credentials, pending human decisions and failed gates remain explicit blockers.
+
 ## Workflow
 - Follow Contract -> RED -> GREEN -> Refactor.
 - Inspect existing source before making changes.

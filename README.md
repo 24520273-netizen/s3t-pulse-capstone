@@ -29,13 +29,19 @@ All demonstration data must be clearly identified as simulated.
 
 ## Status
 
-Steps 1-11 are implemented; see [Step 11 live verification](docs/STEP11_VERIFICATION.md).
-Step 12 Browser WebMCP adds three validated tools to the shared shell, with
-unsupported-browser fallback and browser modal confirmation before local draft
-staging. It never submits an appeal; use the existing authenticated dossier form.
-See [Step 12 contract](docs/STEP12_CONTRACT.md) and `/llms.txt` for discovery.
+Steps 1-11 remain implemented; Step 12 Browser WebMCP is committed as 6266e1a.
+See docs/STEP12_VERIFICATION.md for native discovery/read execution and clearly
+separated injected runtime/consent tests. Local appeal staging never submits.
 
-Run `npm.cmd run verify:quality -- 12` for the recorded regression gates.
-The user-confirmed continuation is documented in [Steps 12-14](docs/STEP12_14_PLAN.md).
-Step 13 includes MCP, ToolLoopAgent and self-healing QA; Step 14 is Sentry,
-Lighthouse and Accessibility. No deployment or Step 15-17 work is included.
+Latest authorized scope: Step 13 Custom Developer MCP, Step 14 Dual-Agent
+Integration. See docs/STEP12_14_PLAN.md. No new Sentry, Lighthouse, CI/CD,
+deployment, final submission or Step 15-17 work is included.
+
+Step 13 provides the three schema-validated audit/proposal tools, restricted
+workspace/origin, secure stdio/HTTP and isolated fixtures. See
+packages/mcp-audit/README.md and docs/STEP13_VERIFICATION.md. Mongoose 8 dependency
+mitigations and remaining raw audit findings are documented in
+STEP13_DEPENDENCY_REMEDIATION.md under docs.
+
+Step 14 adds the bounded agent and human-approved self-healing separately after
+the server commit's gates pass. Never place Gemini keys or real .env files in Git.

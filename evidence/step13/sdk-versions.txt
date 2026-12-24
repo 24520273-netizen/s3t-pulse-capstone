@@ -1,0 +1,27 @@
+s3t-pulse-capstone@1.0.0 C:\Users\Admin\OneDrive\Tài liệu\HK1-Nam 3\PHÁT TRIỂN WEB\Lab6_HW\s3t-pulse-capstone
+├─┬ @s3t-pulse/api@1.0.0 -> .\apps\api
+│ └── zod@4.6.7
+├─┬ @s3t-pulse/football@1.0.0 -> .\packages\football
+│ └── zod@4.6.7 deduped
+├─┬ @s3t-pulse/mcp-audit@1.0.0 -> .\packages\mcp-audit
+│ ├─┬ @ai-sdk/google@4.0.139
+│ │ ├─┬ @ai-sdk/provider-utils@5.0.92
+│ │ │ └── zod@4.6.7 deduped
+│ │ └── zod@4.6.7 deduped
+│ ├── @google/genai@3.9.0
+│ ├─┬ @modelcontextprotocol/client@2.5.0
+│ │ ├─┬ @modelcontextprotocol/core@2.5.0
+│ │ │ └── zod@4.6.7 deduped
+│ │ └── zod@4.6.7 deduped
+│ ├─┬ @modelcontextprotocol/node@2.1.2
+│ │ └── @modelcontextprotocol/server@2.5.0 deduped
+│ ├─┬ @modelcontextprotocol/server@2.5.0
+│ │ └── zod@4.6.7 deduped
+│ ├── @playwright/mcp@0.0.87
+│ ├─┬ ai@7.1.5
+│ │ ├─┬ @ai-sdk/gateway@4.0.167
+│ │ │ └── zod@4.6.7 deduped
+│ │ └── zod@4.6.7 deduped
+│ └── zod@4.6.7 deduped
+└─┬ @s3t-pulse/web@1.0.0 -> .\apps\web
+  └── zod@4.6.7 deduped

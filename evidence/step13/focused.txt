@@ -1,0 +1,11 @@
+
+ RUN  v5.1.2 C:/Users/Admin/OneDrive/Tài liệu/HK1-Nam 3/PHÁT TRIỂN WEB/Lab6_HW/s3t-pulse-capstone
+
+
+ Test Files  14 passed (14)
+      Tests  122 passed (122)
+   Start at  13:18:18
+   Duration  26.75s (tests 75%, import 23%, transform 2%)
+
+    Isolate  14 workers spawned · ~229ms startup each (spawn + environment, per file)
+             at least ~1.38s faster with isolate: false — reuses workers across files instead of one per file

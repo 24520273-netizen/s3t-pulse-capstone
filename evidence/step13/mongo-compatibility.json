@@ -1,0 +1,8 @@
+{
+  "recordedAt": "2026-12-24T06:55:30.736Z",
+  "database": "s3t_pulse_capstone",
+  "setName": "s3t-rs",
+  "isWritablePrimary": true,
+  "port": 27018,
+  "status": "PASS"
+}
